@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rekenen</title>
+  <style>
+    :root {
+      --bg:       #FAFBFD;
+      --text:     #1A1A2E;
+      --primary:  #3B5BDB;
+      --muted:    #6B7280;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    .hero {
+      text-align: center;
+      max-width: 500px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero .sub {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat .number {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .stat .label {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 2rem;
+      background: var(--primary);
+      color: white;
+      border-radius: 9999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: transform 200ms, box-shadow 200ms;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(59, 91, 219, 0.3);
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.3rem 0.8rem;
+      background: #FEF3C7;
+      color: #D97706;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <h1>Rekenen</h1>
+    <p class="sub">
+      Het complete Nederlandse reken-curriculum.<br>
+      Van tellen tot integreren — elke oefening met uitleg, oefening en toets.
+    </p>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="number">81</div>
+        <div class="label">oefeningen</div>
+      </div>
+      <div class="stat">
+        <div class="number">10</div>
+        <div class="label">domeinen</div>
+      </div>
+      <div class="stat">
+        <div class="number">4–18</div>
+        <div class="label">jaar</div>
+      </div>
+    </div>
+
+    <a href="stijlgids.html" class="btn">Bekijk stijlgids</a>
+
+    <div class="badge">In ontwikkeling</div>
+  </div>
+
+</body>
+</html>

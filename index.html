@@ -3,125 +3,936 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rekenen</title>
+  <title>Rekenen — Het complete Nederlandse reken-curriculum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg:       #FAFBFD;
-      --text:     #1A1A2E;
-      --primary:  #3B5BDB;
-      --muted:    #6B7280;
+      --bg:            #FAFBFD;
+      --bg-card:       #FFFFFF;
+      --text:          #1A1A2E;
+      --text-muted:    #6B7280;
+      --primary:       #3B5BDB;
+      --primary-light: #E8EDFF;
+      --secondary:     #F59E0B;
+      --success:       #22C55E;
+
+      --domein-getallen:    #3B82F6;
+      --domein-bewerkingen: #F59E0B;
+      --domein-breuken:     #EC4899;
+      --domein-meten:       #14B8A6;
+      --domein-meetkunde:   #8B5CF6;
+      --domein-verbanden:   #F97316;
+      --domein-algebra:     #6366F1;
+      --domein-functies:    #0EA5E9;
+      --domein-statistiek:  #22D3EE;
+      --domein-meetkunde-vo:#A855F7;
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       color: var(--text);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
-      padding: 2rem;
+      line-height: 1.6;
+      overflow-x: hidden;
     }
 
+    /* ═══════════════════════════════════════
+       NAV
+       ═══════════════════════════════════════ */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(250, 251, 253, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      padding: 0.75rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    nav .logo {
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    nav .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    nav .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 200ms;
+    }
+
+    nav .nav-links a:hover { color: var(--primary); }
+
+    /* ═══════════════════════════════════════
+       HERO
+       ═══════════════════════════════════════ */
     .hero {
+      padding: 8rem 2rem 4rem;
       text-align: center;
-      max-width: 500px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 0.3rem 1rem;
+      background: var(--primary-light);
+      color: var(--primary);
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
     }
 
     .hero h1 {
-      font-size: 3rem;
-      font-weight: 800;
-      margin-bottom: 0.5rem;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 .gradient {
+      background: linear-gradient(135deg, var(--primary), #8B5CF6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
     }
 
     .hero .sub {
-      font-size: 1.1rem;
-      color: var(--muted);
-      margin-bottom: 2rem;
-      line-height: 1.6;
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin: 0 auto 2.5rem;
+      line-height: 1.7;
     }
 
-    .stats {
+    .hero-stats {
       display: flex;
       justify-content: center;
-      gap: 2rem;
-      margin-bottom: 2rem;
+      gap: 3rem;
+      margin-bottom: 2.5rem;
     }
 
-    .stat {
-      text-align: center;
-    }
-
-    .stat .number {
-      font-size: 2rem;
-      font-weight: 800;
+    .hero-stat .number {
+      font-size: 2.5rem;
+      font-weight: 900;
       color: var(--primary);
+      line-height: 1;
     }
 
-    .stat .label {
+    .hero-stat .label {
       font-size: 0.8rem;
-      color: var(--muted);
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-top: 0.25rem;
     }
 
     .btn {
-      display: inline-block;
-      padding: 0.75rem 2rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 2rem;
+      border-radius: 9999px;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 200ms;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary {
       background: var(--primary);
       color: white;
-      border-radius: 9999px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 1rem;
-      transition: transform 200ms, box-shadow 200ms;
+      box-shadow: 0 4px 14px rgba(59, 91, 219, 0.25);
     }
 
-    .btn:hover {
+    .btn-primary:hover {
       transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(59, 91, 219, 0.3);
+      box-shadow: 0 6px 20px rgba(59, 91, 219, 0.35);
     }
 
-    .badge {
-      display: inline-block;
-      margin-top: 1.5rem;
-      padding: 0.3rem 0.8rem;
-      background: #FEF3C7;
-      color: #D97706;
+    .btn-ghost {
+      background: transparent;
+      color: var(--text-muted);
+      border: 2px solid #E5E7EB;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* ═══════════════════════════════════════
+       SECTION BASE
+       ═══════════════════════════════════════ */
+    section {
+      padding: 5rem 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.01em;
+    }
+
+    .section-sub {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin-bottom: 3rem;
+      line-height: 1.7;
+    }
+
+    /* ═══════════════════════════════════════
+       HOE WERKT HET
+       ═══════════════════════════════════════ */
+    .flow-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .flow-card {
+      background: var(--bg-card);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+      border: 1px solid rgba(0,0,0,0.06);
+      transition: all 300ms;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .flow-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+    }
+
+    .flow-card .step-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: white;
+      margin-bottom: 1.25rem;
+    }
+
+    .flow-card h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .flow-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .flow-card .icon-bg {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      font-size: 6rem;
+      opacity: 0.06;
+      font-weight: 900;
+    }
+
+    /* ═══════════════════════════════════════
+       DOMEINEN
+       ═══════════════════════════════════════ */
+    .domain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .domain-card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      padding: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+      border: 1px solid rgba(0,0,0,0.06);
+      transition: all 300ms;
+      cursor: default;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .domain-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+
+    .domain-card .domain-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      color: white;
+      margin-bottom: 1rem;
+    }
+
+    .domain-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .domain-card .count {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .domain-card .bar {
+      margin-top: 0.75rem;
+      height: 4px;
+      background: #F3F4F6;
       border-radius: 9999px;
+      overflow: hidden;
+    }
+
+    .domain-card .bar .fill {
+      height: 100%;
+      border-radius: 9999px;
+      transition: width 800ms ease;
+    }
+
+    /* ═══════════════════════════════════════
+       LEERPAD
+       ═══════════════════════════════════════ */
+    .path-container {
+      position: relative;
+    }
+
+    .path-line {
+      position: absolute;
+      left: 28px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(to bottom, var(--primary), #8B5CF6, var(--secondary));
+      border-radius: 9999px;
+      opacity: 0.2;
+    }
+
+    .path-tier {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+      position: relative;
+    }
+
+    .path-dot {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
       font-size: 0.75rem;
+      color: white;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      z-index: 1;
+    }
+
+    .path-content {
+      flex: 1;
+      padding-top: 0.25rem;
+    }
+
+    .path-content h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .path-content .age {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .path-topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .path-topic {
+      padding: 0.2rem 0.6rem;
+      background: var(--primary-light);
+      color: var(--primary);
+      border-radius: 9999px;
+      font-size: 0.7rem;
       font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* ═══════════════════════════════════════
+       ZOEK & FILTER
+       ═══════════════════════════════════════ */
+    #zoek-sectie {
+      background: var(--bg-card);
+      border-radius: 24px;
+      padding: 3rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+      border: 1px solid rgba(0,0,0,0.06);
+      max-width: 1100px;
+      margin: 0 auto 5rem;
+    }
+
+    .search-bar {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .search-bar input {
+      flex: 1;
+      padding: 0.85rem 1.25rem;
+      border: 2px solid #E5E7EB;
+      border-radius: 9999px;
+      font-size: 1rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 200ms;
+    }
+
+    .search-bar input:focus { border-color: var(--primary); }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .chip {
+      padding: 0.4rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border: 2px solid #E5E7EB;
+      background: transparent;
+      cursor: pointer;
+      transition: all 200ms;
+      font-family: inherit;
+      color: var(--text-muted);
+    }
+
+    .chip:hover, .chip.active {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 0.75rem;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    .result-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      border-radius: 12px;
+      transition: background 200ms;
+      cursor: default;
+    }
+
+    .result-item:hover { background: var(--primary-light); }
+
+    .result-item .ri-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .result-item .ri-title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      flex: 1;
+    }
+
+    .result-item .ri-meta {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .results-count {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    /* ═══════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════ */
+    footer {
+      text-align: center;
+      padding: 3rem 2rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(0,0,0,0.06);
+    }
+
+    footer a { color: var(--primary); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* ═══════════════════════════════════════
+       RESPONSIVE
+       ═══════════════════════════════════════ */
+    @media (max-width: 768px) {
+      .flow-grid { grid-template-columns: 1fr; }
+      .hero-stats { gap: 1.5rem; }
+      .hero-stat .number { font-size: 2rem; }
+      nav .nav-links { display: none; }
+      #zoek-sectie { padding: 1.5rem; margin: 0 1rem 3rem; }
+      section { padding: 3rem 1.5rem; }
+      .domain-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 480px) {
+      .domain-grid { grid-template-columns: 1fr; }
+      .hero-stats { flex-direction: column; gap: 1rem; }
     }
   </style>
 </head>
 <body>
 
-  <div class="hero">
-    <h1>Rekenen</h1>
-    <p class="sub">
-      Het complete Nederlandse reken-curriculum.<br>
-      Van tellen tot integreren — elke oefening met uitleg, oefening en toets.
-    </p>
+  <!-- ═══ NAV ═══ -->
+  <nav>
+    <a href="#" class="logo">Rekenen</a>
+    <ul class="nav-links">
+      <li><a href="#hoe-werkt-het">Hoe werkt het</a></li>
+      <li><a href="#domeinen">Domeinen</a></li>
+      <li><a href="#leerpad">Leerpad</a></li>
+      <li><a href="#zoek-sectie">Zoeken</a></li>
+    </ul>
+  </nav>
 
-    <div class="stats">
-      <div class="stat">
+  <!-- ═══ HERO ═══ -->
+  <header class="hero">
+    <div class="hero-badge">In ontwikkeling</div>
+    <h1>Leer rekenen.<br><span class="gradient">Van tellen tot integreren.</span></h1>
+    <p class="sub">
+      Het complete Nederlandse reken-curriculum in&eacute;&eacute;n webapp.
+      Elke oefening met uitleg, interactieve opgaven en een toets.
+      Gebouwd volgens de SLO-kerndoelen.
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat">
         <div class="number">81</div>
         <div class="label">oefeningen</div>
       </div>
-      <div class="stat">
+      <div class="hero-stat">
         <div class="number">10</div>
         <div class="label">domeinen</div>
       </div>
-      <div class="stat">
-        <div class="number">4–18</div>
+      <div class="hero-stat">
+        <div class="number">4&ndash;18</div>
         <div class="label">jaar</div>
       </div>
     </div>
+    <div class="hero-buttons">
+      <a href="#zoek-sectie" class="btn btn-primary">Bekijk oefeningen &#8595;</a>
+      <a href="#hoe-werkt-het" class="btn btn-ghost">Hoe werkt het?</a>
+    </div>
+  </header>
 
-    <a href="stijlgids.html" class="btn">Bekijk stijlgids</a>
+  <!-- ═══ HOE WERKT HET ═══ -->
+  <section id="hoe-werkt-het">
+    <div class="section-label">Aanpak</div>
+    <h2 class="section-title">Drie stappen per onderwerp</h2>
+    <p class="section-sub">
+      Elk onderwerp volgt dezelfde structuur: eerst begrijpen, dan oefenen, dan bewijzen dat je het kunt.
+    </p>
 
-    <div class="badge">In ontwikkeling</div>
+    <div class="flow-grid">
+      <div class="flow-card">
+        <div class="icon-bg">1</div>
+        <div class="step-num" style="background: #6366F1;">1</div>
+        <h3>Uitleg</h3>
+        <p>Helder uitgelegd met voorbeelden, animaties en een ankersituatie uit het echte leven. Je begrijpt het <em>waarom</em> voor je begint te rekenen.</p>
+      </div>
+      <div class="flow-card">
+        <div class="icon-bg">2</div>
+        <div class="step-num" style="background: var(--secondary);">2</div>
+        <h3>Oefenen</h3>
+        <p>Interactieve opgaven met directe feedback. Fout? Je krijgt een hint. Nog steeds lastig? AI legt het stap voor stap uit.</p>
+      </div>
+      <div class="flow-card">
+        <div class="icon-bg">3</div>
+        <div class="step-num" style="background: var(--success);">3</div>
+        <h3>Toets</h3>
+        <p>Een korte toets zonder hulp. Haal je 80%? Dan heb je het onderwerp afgerond en kun je door naar het volgende.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DOMEINEN ═══ -->
+  <section id="domeinen">
+    <div class="section-label">Curriculum</div>
+    <h2 class="section-title">10 wiskundige domeinen</h2>
+    <p class="section-sub">
+      Van simpel tellen tot statistisch toetsen &mdash; elk domein bouwt voort op het vorige.
+    </p>
+
+    <div class="domain-grid">
+      <div class="domain-card">
+        <div class="domain-icon" style="background: var(--domein-getallen);">&#x1D7D8;</div>
+        <h3>Getallen</h3>
+        <div class="count">10 oefeningen</div>
+        <div class="bar"><div class="fill" style="width:100%; background: var(--domein-getallen);"></div></div>
+      </div>
+      <div class="domain-card">
+        <div class="domain-icon" style="background: var(--domein-bewerkingen);">&#43;</div>
+        <h3>Bewerkingen</h3>
+        <div class="count">11 oefeningen</div>
+        <div class="bar"><div class="fill" style="width:85%; background: var(--domein-bewerkingen);"></div></div>
+      </div>
+      <div class="domain-card">
+        <div class="domain-icon" style="background: var(--domein-breuken);">&#189;</div>
+        <h3>Breuken &amp; Verhoudingen</h3>
+        <div class="count">7 oefeningen</div>
+        <div class="bar"><div class="fill" style="width:54%; background: var(--domein-breuken);"></div></div>
+      </div>
+      <div class="domain-card">
+        <div class="domain-icon" style="background: var(--domein-meten);">&#9199;</div>
+        <h3>Meten</h3>
+        <div class="count">13 oefeningen</div>
+        <div class="bar"><div class="fill" style="width:100%; background: var(--domein-meten);"></div></div>
+      </div>
+      <div class="domain-card">
+        <div class="domain-icon" style="background: var(--domein-meetkunde);">&#9651;</div>
+        <h3>Meetkunde</h3>
+        <div class="count">5 oefeningen</div>
+        <div class="bar"><div class="fill" style="width:38%; background: var(--domein-meetkunde);"></div></div>
+      </div>
+      <div class="domain-card">
+        <div class="domain-icon" style="background: var(--domein-verbanden);">&#8599;</div>
+        <h3>Verbanden &amp; Patronen</h3>
+        <div class="count">5 oefeningen</div>
+        <div class="bar"><div class="fill" style="width:38%; background: var(--domein-verbanden);"></div></div>
+      </div>
+      <div class="domain-card">
+        <div class="domain-icon" style="background: var(--domein-algebra);"><em>x</em></div>
+        <h3>Algebra</h3>
+        <div class="count">7 oefeningen</div>
+        <div class="bar"><div class="fill" style="width:54%; background: var(--domein-algebra);"></div></div>
+      </div>
+      <div class="domain-card">
+        <div class="domain-icon" style="background: var(--domein-functies);">&#402;</div>
+        <h3>Functies</h3>
+        <div class="count">9 oefeningen</div>
+        <div class="bar"><div class="fill" style="width:69%; background: var(--domein-functies);"></div></div>
+      </div>
+      <div class="domain-card">
+        <div class="domain-icon" style="background: var(--domein-statistiek);">&#963;</div>
+        <h3>Statistiek &amp; Kansen</h3>
+        <div class="count">8 oefeningen</div>
+        <div class="bar"><div class="fill" style="width:62%; background: var(--domein-statistiek);"></div></div>
+      </div>
+      <div class="domain-card">
+        <div class="domain-icon" style="background: var(--domein-meetkunde-vo);">&#8736;</div>
+        <h3>Meetkunde VO</h3>
+        <div class="count">6 oefeningen</div>
+        <div class="bar"><div class="fill" style="width:46%; background: var(--domein-meetkunde-vo);"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LEERPAD ═══ -->
+  <section id="leerpad">
+    <div class="section-label">Leerroute</div>
+    <h2 class="section-title">Van groep 1 tot VWO 6</h2>
+    <p class="section-sub">
+      Elk niveau bouwt voort op het vorige. De app houdt bij waar je bent en wat je kunt.
+    </p>
+
+    <div class="path-container">
+      <div class="path-line"></div>
+
+      <div class="path-tier">
+        <div class="path-dot" style="background: linear-gradient(135deg, #3B82F6, #60A5FA);">Gr 1-2</div>
+        <div class="path-content">
+          <h3>Groep 1-2</h3>
+          <div class="age">Leeftijd 4-6 &middot; 12 oefeningen</div>
+          <div class="path-topics">
+            <span class="path-topic">Tellen tot 20</span>
+            <span class="path-topic">Cijfers schrijven</span>
+            <span class="path-topic">Optellen tot 5</span>
+            <span class="path-topic">Vormen</span>
+            <span class="path-topic">Meten</span>
+            <span class="path-topic">Patronen</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="path-tier">
+        <div class="path-dot" style="background: linear-gradient(135deg, #22C55E, #4ADE80);">Gr 3-4</div>
+        <div class="path-content">
+          <h3>Groep 3-4</h3>
+          <div class="age">Leeftijd 6-8 &middot; 11 oefeningen</div>
+          <div class="path-topics">
+            <span class="path-topic">+/- tot 100</span>
+            <span class="path-topic">Tafels</span>
+            <span class="path-topic">Delen</span>
+            <span class="path-topic">Klok</span>
+            <span class="path-topic">Geld</span>
+            <span class="path-topic">Gewicht &amp; inhoud</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="path-tier">
+        <div class="path-dot" style="background: linear-gradient(135deg, #F59E0B, #FBBF24);">Gr 5-6</div>
+        <div class="path-content">
+          <h3>Groep 5-6</h3>
+          <div class="age">Leeftijd 8-10 &middot; 15 oefeningen</div>
+          <div class="path-topics">
+            <span class="path-topic">Grote getallen</span>
+            <span class="path-topic">Lang delen</span>
+            <span class="path-topic">Breuken</span>
+            <span class="path-topic">Verhoudingen</span>
+            <span class="path-topic">Oppervlakte</span>
+            <span class="path-topic">Patronen</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="path-tier">
+        <div class="path-dot" style="background: linear-gradient(135deg, #EC4899, #F472B6);">Gr 7-8</div>
+        <div class="path-content">
+          <h3>Groep 7-8</h3>
+          <div class="age">Leeftijd 10-12 &middot; 8 oefeningen</div>
+          <div class="path-topics">
+            <span class="path-topic">Negatieve getallen</span>
+            <span class="path-topic">Decimalen</span>
+            <span class="path-topic">Procenten</span>
+            <span class="path-topic">Schaal</span>
+            <span class="path-topic">Co&ouml;rdinaten</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="path-tier">
+        <div class="path-dot" style="background: linear-gradient(135deg, #6366F1, #818CF8);">VO 1-2</div>
+        <div class="path-content">
+          <h3>Voortgezet onderwijs &mdash; onderbouw</h3>
+          <div class="age">Leeftijd 12-14 &middot; 20 oefeningen</div>
+          <div class="path-topics">
+            <span class="path-topic">Algebra</span>
+            <span class="path-topic">Lineaire functies</span>
+            <span class="path-topic">Pythagoras</span>
+            <span class="path-topic">Statistiek</span>
+            <span class="path-topic">Kansrekening</span>
+            <span class="path-topic">Eenheden</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="path-tier">
+        <div class="path-dot" style="background: linear-gradient(135deg, #8B5CF6, #A855F7);">VO 3-6</div>
+        <div class="path-content">
+          <h3>Voortgezet onderwijs &mdash; bovenbouw</h3>
+          <div class="age">Leeftijd 14-18 &middot; 15 oefeningen</div>
+          <div class="path-topics">
+            <span class="path-topic">Kwadratisch</span>
+            <span class="path-topic">Exponenti&euml;el</span>
+            <span class="path-topic">Goniometrie</span>
+            <span class="path-topic">Differenti&euml;ren</span>
+            <span class="path-topic">Integreren</span>
+            <span class="path-topic">Vectoren</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ZOEK & FILTER ═══ -->
+  <div id="zoek-sectie">
+    <div class="section-label">Verkennen</div>
+    <h2 class="section-title">Zoek een oefening</h2>
+    <p class="section-sub" style="margin-bottom: 1.5rem;">
+      Typ een onderwerp of filter op groep.
+    </p>
+
+    <div class="search-bar">
+      <input type="text" id="search-input" placeholder="Zoek op naam, domein of onderwerp...">
+    </div>
+
+    <div class="filter-chips" id="filter-chips">
+      <button class="chip active" data-filter="all">Alles</button>
+      <button class="chip" data-filter="PO-1">Groep 1-2</button>
+      <button class="chip" data-filter="PO-2">Groep 3-4</button>
+      <button class="chip" data-filter="PO-3">Groep 5-6</button>
+      <button class="chip" data-filter="PO-4">Groep 7-8</button>
+      <button class="chip" data-filter="VO-1">VO onderbouw</button>
+      <button class="chip" data-filter="VO-2">VO midden</button>
+      <button class="chip" data-filter="VO-3">VO bovenbouw</button>
+    </div>
+
+    <div class="results-count" id="results-count">81 oefeningen</div>
+    <div class="results-grid" id="results-grid"></div>
   </div>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <p>
+      Rekenen &mdash; gebouwd door Tobias &amp; Claude &middot;
+      <a href="https://github.com/assistanttobias/rekenen">GitHub</a> &middot;
+      Curriculum volgens <a href="https://www.slo.nl" target="_blank" rel="noopener">SLO</a> kerndoelen
+    </p>
+  </footer>
+
+  <script>
+    // ── Curriculum data (loaded inline for zero-build setup) ──
+    const DOMAIN_COLORS = {
+      'Getallen':              '#3B82F6',
+      'Bewerkingen':           '#F59E0B',
+      'Breuken & Verhoudingen':'#EC4899',
+      'Meten':                 '#14B8A6',
+      'Meetkunde':             '#8B5CF6',
+      'Verbanden & Patronen':  '#F97316',
+      'Algebra':               '#6366F1',
+      'Functies':              '#0EA5E9',
+      'Statistiek & Kansen':   '#22D3EE',
+      'Meetkunde VO':          '#A855F7',
+    };
+
+    const TIER_LABELS = {
+      'PO-1': 'Groep 1-2',
+      'PO-2': 'Groep 3-4',
+      'PO-3': 'Groep 5-6',
+      'PO-4': 'Groep 7-8',
+      'VO-1': 'VO onderbouw',
+      'VO-2': 'VO midden',
+      'VO-3': 'VO bovenbouw',
+    };
+
+    let curriculum = [];
+
+    // Load curriculum
+    fetch('curriculum.json')
+      .then(r => r.json())
+      .then(data => {
+        curriculum = data.nodes;
+        renderResults(curriculum);
+      });
+
+    // ── Search & Filter ──
+    const searchInput = document.getElementById('search-input');
+    const resultsGrid = document.getElementById('results-grid');
+    const resultsCount = document.getElementById('results-count');
+    const filterChips = document.getElementById('filter-chips');
+
+    let activeFilter = 'all';
+
+    searchInput.addEventListener('input', applyFilters);
+
+    filterChips.addEventListener('click', (e) => {
+      if (!e.target.classList.contains('chip')) return;
+      filterChips.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      e.target.classList.add('active');
+      activeFilter = e.target.dataset.filter;
+      applyFilters();
+    });
+
+    function applyFilters() {
+      const query = searchInput.value.toLowerCase().trim();
+      let filtered = curriculum;
+
+      if (activeFilter !== 'all') {
+        filtered = filtered.filter(n => n.tier === activeFilter);
+      }
+
+      if (query) {
+        filtered = filtered.filter(n =>
+          n.titel.toLowerCase().includes(query) ||
+          n.domein.toLowerCase().includes(query) ||
+          n.id.toLowerCase().includes(query) ||
+          (n.vaardigheden && n.vaardigheden.some(v => v.toLowerCase().includes(query)))
+        );
+      }
+
+      renderResults(filtered);
+    }
+
+    function renderResults(nodes) {
+      resultsCount.textContent = `${nodes.length} oefening${nodes.length !== 1 ? 'en' : ''}`;
+
+      resultsGrid.innerHTML = nodes.map(n => {
+        const color = DOMAIN_COLORS[n.domein] || '#6B7280';
+        const tier = TIER_LABELS[n.tier] || n.tier;
+        return `
+          <div class="result-item">
+            <div class="ri-dot" style="background: ${color};"></div>
+            <div class="ri-title">${n.titel}</div>
+            <div class="ri-meta">${tier}</div>
+          </div>
+        `;
+      }).join('');
+    }
+  </script>
 
 </body>
 </html>

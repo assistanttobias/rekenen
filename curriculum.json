@@ -1,0 +1,2680 @@
+{
+  "meta": {
+    "versie": "1.0",
+    "standaard": "SLO / Nederlandse kerndoelen",
+    "leeftijdsbereik": "4-18",
+    "pedagogischFilosofie": "Realistic Mathematics Education (RME) — constructief, contextueel",
+    "totalNodes": 81,
+    "domeinen": [
+      "Getallen",
+      "Bewerkingen",
+      "Breuken & Verhoudingen",
+      "Meten",
+      "Meetkunde",
+      "Verbanden & Patronen",
+      "Algebra",
+      "Functies",
+      "Statistiek & Kansen",
+      "Meetkunde VO"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "PO-GET-01",
+      "titel": "Tellen tot 10",
+      "domein": "Getallen",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert getallen te gebruiken om hoeveelheden aan te duiden",
+      "vereist": [],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Tel objecten 1-10 met één-op-één-correspondentie",
+        "Begrijp kardinaliteit: het laatste getal zegt het totaal",
+        "Tel ongeacht de opstelling (rij, kring, verspreid)",
+        "Beantwoord 'hoeveel?'-vragen tot 10"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De klas deelt koekjes uit. Hoeveel kinderen zitten er vandaag in de kring?",
+        "kernvraag": "Hoe weet je zeker dat je niemand overgeslagen hebt?",
+        "ontdekkingsdoel": "De leerling ontdekt dat aanwijzen + zeggen samen zorgt dat je niks mist",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["1-5", "1-10"],
+          "context": ["koekjes", "potloden", "kinderen", "blokken", "schoenen"],
+          "representatie": ["fysieke objecten", "plaatjes", "vingers"]
+        },
+        "hints": [
+          "Wijs elk object aan terwijl je telt",
+          "Schuif elk object opzij als je het geteld hebt",
+          "Het getal dat je het laatste zegt, is het antwoord"
+        ]
+      }
+    },
+    {
+      "id": "PO-GET-02",
+      "titel": "Getallen herkennen en schrijven 0-10",
+      "domein": "Getallen",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert getallen te lezen en te schrijven",
+      "vereist": ["PO-GET-01"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Herken geschreven cijfers 0-10",
+        "Koppel cijfer aan hoeveelheid",
+        "Schrijf cijfers 0-10 leesbaar"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Op de deur van elke klas hangt een nummer. Welke klas is dit?",
+        "kernvraag": "Hoe weet je welk getal het is als je het niet opschrijft?",
+        "ontdekkingsdoel": "Cijfers zijn afspraken — symbolen die we gebruiken zodat iedereen hetzelfde begrijpt",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["0-5", "0-10"],
+          "context": ["klaslokalen", "huisnummers", "leeftijden", "bushaltes"],
+          "representatie": ["schrijven", "herkennen", "koppelen aan hoeveelheid"]
+        },
+        "hints": [
+          "Welke getallen ken je al?",
+          "Wat lijkt op elkaar? (6 en 9, 1 en 7)",
+          "Teken zoveel stippen als het getal"
+        ]
+      }
+    },
+    {
+      "id": "PO-GET-03",
+      "titel": "Tellen tot 20",
+      "domein": "Getallen",
+      "tier": "PO-1",
+      "groep": [2],
+      "slo_kerndoel": "De leerling leert getallen te gebruiken om hoeveelheden aan te duiden",
+      "vereist": ["PO-GET-01", "PO-GET-02"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Tel objecten tot 20",
+        "Begrijp tieners als 'tien en nog wat'",
+        "Tel door vanaf elk getal binnen 20"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De gymzaal heeft stoelen in twee rijen. Hoeveel stoelen zijn er?",
+        "kernvraag": "Kun je sneller tellen dan per één?",
+        "ontdekkingsdoel": "Groeperen in tienen maakt tellen sneller en veiliger",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["11-15", "16-20"],
+          "context": ["stoelen", "boeken", "stickers", "stappen"],
+          "representatie": ["tien-frame", "blokken van 10", "getallenlijn"]
+        },
+        "hints": [
+          "Tel eerst een groep van tien",
+          "Hoeveel zijn er daarna nog?",
+          "Tien en drie is..."
+        ]
+      }
+    },
+    {
+      "id": "PO-GET-04",
+      "titel": "Ordenen en vergelijken tot 10",
+      "domein": "Getallen",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert de betekenis van de basisbewerkingen",
+      "vereist": ["PO-GET-02"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 6,
+      "vaardigheden": [
+        "Vergelijk twee hoeveelheden (meer, minder, evenveel)",
+        "Orden getallen 0-10 op een lijn",
+        "Gebruik vocabulaire: groter dan, kleiner dan, gelijk aan"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Twee kinderen hebben snoepjes. Wie heeft er meer? Hoe weet je dat zeker?",
+        "kernvraag": "Moet je altijd tellen om te weten wie er meer heeft?",
+        "ontdekkingsdoel": "Je kunt koppelen (één-op-één) om te vergelijken zonder te tellen",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["0-5", "0-10"],
+          "context": ["snoepjes", "knikkers", "stickers", "boeken"],
+          "representatie": ["objecten", "stippen", "getallenlijn"]
+        },
+        "hints": [
+          "Leg ze naast elkaar, één voor één",
+          "Welke groep heeft iets over?",
+          "Welk getal staat verder op de lijn?"
+        ]
+      }
+    },
+    {
+      "id": "PO-BEW-01",
+      "titel": "Optellen binnen 5",
+      "domein": "Bewerkingen",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert de betekenis van optellen",
+      "vereist": ["PO-GET-01"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Begrijp optellen als 'samenvoegen'",
+        "Representeer optelling met objecten en tekeningen",
+        "Tel op binnen 5 vlot en zonder materiaal"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Op de ene plank staan 2 boeken, op de andere 3. Hoeveel boeken zijn er?",
+        "kernvraag": "Wat doe je eigenlijk als je optelt?",
+        "ontdekkingsdoel": "Optellen is twee groepen samenvoegen tot één",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["som tot 3", "som tot 5"],
+          "context": ["boeken", "appels", "kinderen", "blokken"],
+          "representatie": ["fysieke objecten", "tekening", "vingers", "symbolen"]
+        },
+        "hints": [
+          "Leg de eerste groep neer, dan de tweede",
+          "Schuif ze samen — hoeveel zijn het er nu?",
+          "Tel alles wat er nu is"
+        ]
+      }
+    },
+    {
+      "id": "PO-BEW-02",
+      "titel": "Aftrekken binnen 5",
+      "domein": "Bewerkingen",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert de betekenis van aftrekken",
+      "vereist": ["PO-BEW-01"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Begrijp aftrekken als 'wegnemen'",
+        "Begrijp aftrekken als 'verschil bepalen'",
+        "Trek af binnen 5 met objecten en tekeningen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Er zijn 4 koekjes op het bord. Jij pakt er 2. Hoeveel zijn er nog?",
+        "kernvraag": "Zijn 'wegnemen' en 'verschil' hetzelfde?",
+        "ontdekkingsdoel": "Aftrekken heeft twee betekenissen — en beide komen voor in het echte leven",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["verschil tot 3", "verschil tot 5"],
+          "context": ["koekjes", "ballen", "stickers", "bloemen"],
+          "representatie": ["objecten weghalen", "tekening doorstrepen", "getallenlijn terug"]
+        },
+        "hints": [
+          "Begin met het totaal",
+          "Haal het aantal weg dat je nodig hebt",
+          "Tel wat er overblijft"
+        ]
+      }
+    },
+    {
+      "id": "PO-MEE-01",
+      "titel": "Meten: lengte en gewicht vergelijken",
+      "domein": "Meten",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert meten met standaard en niet-standaard eenheden",
+      "vereist": ["PO-GET-04"],
+      "representatieniveaus": ["concreet"],
+      "geschatteUren": 5,
+      "vaardigheden": [
+        "Vergelijk twee objecten op lengte (langer/korter)",
+        "Vergelijk twee objecten op gewicht (zwaarder/lichter)",
+        "Gebruik vocabulaire: langer, korter, zwaarder, lichter, even lang/zwaar"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Welke potlood is langer — dat van jou of dat van je buurman?",
+        "kernvraag": "Hoe meet je lengte als je geen liniaal hebt?",
+        "ontdekkingsdoel": "Meten is altijd vergelijken — met een object als meetlat",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["potloden", "boeken", "tassen", "armen", "stappen"],
+          "meetmethode": ["direct naast elkaar", "niet-standaard eenheid", "balans"]
+        },
+        "hints": [
+          "Leg ze naast elkaar met de start gelijk",
+          "Welke steekt verder uit?",
+          "Wat weegt zwaarder op de balans?"
+        ]
+      }
+    },
+    {
+      "id": "PO-MEE-02",
+      "titel": "Tijd: dag, week, seizoenen",
+      "domein": "Meten",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert tijdsbegrippen gebruiken",
+      "vereist": [],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 5,
+      "vaardigheden": [
+        "Ken de dagdelen: ochtend, middag, avond, nacht",
+        "Ken de dagen van de week in volgorde",
+        "Ken de vier seizoenen en hun kenmerken"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Wanneer eet jij je ontbijt? En je avondeten? Wat zit daartussenin?",
+        "kernvraag": "Hoe weet je welke dag het morgen is?",
+        "ontdekkingsdoel": "Tijd heeft een vaste volgorde — dat is precies waarom we er op kunnen rekenen",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["schooldagen", "weekenden", "verjaardagen", "seizoensactiviteiten"],
+          "representatie": ["tijdlijn", "weekkalender", "seizoenswiel"]
+        },
+        "hints": [
+          "Wat doe je als je wakker wordt?",
+          "Hoeveel dagen zitten er in een week?",
+          "Welk seizoen komt na de zomer?"
+        ]
+      }
+    },
+    {
+      "id": "PO-GEO-01",
+      "titel": "Vormen herkennen (2D)",
+      "domein": "Meetkunde",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert geometrische figuren herkennen en benoemen",
+      "vereist": [],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 6,
+      "vaardigheden": [
+        "Herken en benoem: cirkel, driehoek, vierkant, rechthoek",
+        "Herken vormen ongeacht grootte of oriëntatie",
+        "Beschrijf vormen met informele taal (hoeken, zijden)"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Zoek in het klaslokaal alle dingen die op een rechthoek lijken. Wat vind je?",
+        "kernvraag": "Is een raam altijd een rechthoek, ook als hij scheef hangt?",
+        "ontdekkingsdoel": "Vormen hebben vaste eigenschappen — die veranderen niet door grootte of stand",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["klaslokaal", "speelplein", "thuis", "stad"],
+          "representatie": ["fysieke objecten", "tekeningen", "foto's"]
+        },
+        "hints": [
+          "Hoeveel zijden heeft het?",
+          "Zijn alle zijden even lang?",
+          "Heeft het scherpe hoeken?"
+        ]
+      }
+    },
+    {
+      "id": "PO-BEW-03",
+      "titel": "Optellen en aftrekken tot 20",
+      "domein": "Bewerkingen",
+      "tier": "PO-2",
+      "groep": [3],
+      "slo_kerndoel": "De leerling beheerst optellen en aftrekken tot 20",
+      "vereist": ["PO-BEW-01", "PO-BEW-02", "PO-GET-03"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Tel op en af tot 20 vlot",
+        "Splits getallen op handige manieren",
+        "Gebruik de getallenlijn als rekenmodel",
+        "Los sommen op met en zonder brug (bijv. 8+5, 13-6)"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "In de bibliotheek zijn 13 boeken uitgeleend. 6 worden teruggebracht. Hoeveel zijn er nog weg?",
+        "kernvraag": "Hoe reken je terug als je niet zomaar kunt aftellen?",
+        "ontdekkingsdoel": "Splitsen maakt lastige sommen makkelijk: 13-6 = 13-3-3",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["zonder brug tot 10", "met brug over 10"],
+          "context": ["bibliotheek", "markt", "gymzaal", "kantine"],
+          "representatie": ["getallenlijn", "splitsen met blokjes", "formeel"]
+        },
+        "hints": [
+          "Zet het grote getal op de getallenlijn",
+          "Hoever moet je terug of vooruit?",
+          "Kun je splitsen tot een rond getal?"
+        ]
+      }
+    },
+    {
+      "id": "PO-BEW-04",
+      "titel": "Optellen en aftrekken tot 100",
+      "domein": "Bewerkingen",
+      "tier": "PO-2",
+      "groep": [3, 4],
+      "slo_kerndoel": "De leerling beheerst optellen en aftrekken tot 100",
+      "vereist": ["PO-BEW-03", "PO-GET-05"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 20,
+      "vaardigheden": [
+        "Tel op en af tot 100",
+        "Werk met tientallen en eenheden",
+        "Los sommen op via de lege getallenlijn",
+        "Reken handig via ronde getallen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De schoolkantine heeft 47 borden. Er komen 28 nieuwe bij. Passen ze allemaal in de kast van 80?",
+        "kernvraag": "Hoe reken je slim — zonder alles te tellen?",
+        "ontdekkingsdoel": "Springen in tienen is sneller dan in enen: 47+20+8 in plaats van 47+28 in één stap",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["tientallen", "tientallen + eenheden", "met overgang"],
+          "context": ["kantine", "sporthal", "supermarkt", "school"],
+          "representatie": ["lege getallenlijn", "splitsen", "formeel algoritme"]
+        },
+        "hints": [
+          "Zet het eerste getal op de lijn",
+          "Voeg eerst de tientallen toe",
+          "Dan de eenheden — pas op voor de tientalgrens"
+        ]
+      }
+    },
+    {
+      "id": "PO-GET-05",
+      "titel": "Getallenstelsel tot 1000",
+      "domein": "Getallen",
+      "tier": "PO-2",
+      "groep": [3, 4],
+      "slo_kerndoel": "De leerling leert het positiestelsel begrijpen",
+      "vereist": ["PO-GET-03"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Begrijp honderdtallen, tientallen, eenheden",
+        "Lees en schrijf getallen tot 1000",
+        "Orden en vergelijk getallen tot 1000",
+        "Begrijp de waarde van een cijfer op basis van positie"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De schoolbibliotheek heeft 342 boeken. Hoe leg je dat uit aan iemand die het getal niet kent?",
+        "kernvraag": "Waarom betekent de '3' in 342 iets anders dan de '3' in 73?",
+        "ontdekkingsdoel": "De positie van een cijfer bepaalt zijn waarde — dat is de slimheid van ons talstelsel",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["tot 100", "tot 500", "tot 1000"],
+          "context": ["bibliotheek", "stad", "voetbalstadion", "spaargeld"],
+          "representatie": ["blokjes (honderd/tien/één)", "getallenlijn", "tabel HTE"]
+        },
+        "hints": [
+          "Hoeveel honderdtallen zijn er?",
+          "En hoeveel tientallen daarna?",
+          "En hoeveel losse eenheden?"
+        ]
+      }
+    },
+    {
+      "id": "PO-BEW-05",
+      "titel": "Tafels van vermenigvuldiging",
+      "domein": "Bewerkingen",
+      "tier": "PO-2",
+      "groep": [3, 4],
+      "slo_kerndoel": "De leerling beheerst de tafels van vermenigvuldiging",
+      "vereist": ["PO-BEW-03"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 25,
+      "vaardigheden": [
+        "Begrijp vermenigvuldigen als herhaald optellen",
+        "Begrijp vermenigvuldigen als rechthoekig arrangement",
+        "Ken de tafels 1 t/m 10 uit het hoofd",
+        "Gebruik commutatieve eigenschap"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De klas gaat op schoolreis. Ze rijden in 4 auto's, elke auto heeft 5 plaatsen. Zijn er genoeg plaatsen?",
+        "kernvraag": "Moet je 5+5+5+5 echt uitrekenen, of is er een slimmere manier?",
+        "ontdekkingsdoel": "Vermenigvuldigen is een shortcut voor herhaald optellen — en je kunt het ook als een rechthoek zien",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "tafel": ["×2", "×5", "×10", "×3", "×4", "×6", "×7", "×8", "×9"],
+          "context": ["auto's", "dozen", "rijen stoelen", "pakketten", "teams"],
+          "representatie": ["herhaald optellen", "rechthoek op ruitjespapier", "tafelkaart"]
+        },
+        "hints": [
+          "Hoeveel groepen zijn er?",
+          "Hoeveel zitten er in elke groep?",
+          "Kun je het als rechthoek tekenen?"
+        ]
+      }
+    },
+    {
+      "id": "PO-BEW-06",
+      "titel": "Delen: verdelen en groeperen",
+      "domein": "Bewerkingen",
+      "tier": "PO-2",
+      "groep": [3, 4],
+      "slo_kerndoel": "De leerling leert de betekenis van delen",
+      "vereist": ["PO-BEW-05"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Begrijp delen als eerlijk verdelen",
+        "Begrijp delen als groeperen",
+        "Leg het verband met vermenigvuldigen",
+        "Los deelsommen op via tafelkennis"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "24 leerlingen gaan samenwerken in groepjes van 4. Hoeveel groepjes zijn er? En als ze in 6 gelijke groepen moeten: hoe groot is elk groepje?",
+        "kernvraag": "Is 24÷4 hetzelfde als 24÷6 of niet? Waarom?",
+        "ontdekkingsdoel": "Delen heeft twee betekenissen: je kunt verdelen (in gelijke groepen) of groeperen (hoeveel groepen van x passen er in?)",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "deeltype": ["verdelen", "groeperen"],
+          "getalbereik": ["tafel 2-5", "tafel 2-10"],
+          "context": ["groepjes", "dozen", "rijen", "zakjes snoep"],
+          "representatie": ["objecten verdelen", "rechthoek splitsen", "deelsom formeel"]
+        },
+        "hints": [
+          "Wat is de vraag: hoeveel in elk groepje, of hoeveel groepjes?",
+          "Welke tafelsom helpt je hier?",
+          "Teken het als een rechthoek"
+        ]
+      }
+    },
+    {
+      "id": "PO-MEE-03",
+      "titel": "Klok lezen (uren en halve uren)",
+      "domein": "Meten",
+      "tier": "PO-2",
+      "groep": [3],
+      "slo_kerndoel": "De leerling leert de klok aflezen",
+      "vereist": ["PO-MEE-02", "PO-GET-03"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Lees hele uren af op analoge klok",
+        "Lees halve uren af",
+        "Verbind analoog met digitaal",
+        "Begrijp AM/PM en 24-uursklok"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De bel gaat om half 3. De gymles duurt een uur. Hoe laat begint de gym?",
+        "kernvraag": "Hoe weet je of de lange wijzer of de korte wijzer het uur aangeeft?",
+        "ontdekkingsdoel": "De klok is een cirkel van 12 uur — de korte wijzer vertelt het uur, de lange de minuten",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "nauwkeurigheid": ["hele uren", "halve uren", "kwartieren"],
+          "context": ["schoolrooster", "tv-gids", "afspraken", "sport"],
+          "representatie": ["analoge klok", "digitale klok", "tijdlijn"]
+        },
+        "hints": [
+          "Welke wijzer is de kortste?",
+          "Waar staat de lange wijzer?",
+          "Bij het halve uur staat de lange wijzer op de 6"
+        ]
+      }
+    },
+    {
+      "id": "PO-MEE-04",
+      "titel": "Lengte meten met centimeters en meters",
+      "domein": "Meten",
+      "tier": "PO-2",
+      "groep": [3, 4],
+      "slo_kerndoel": "De leerling leert meten met standaardeenheden",
+      "vereist": ["PO-MEE-01", "PO-GET-05"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Meet lengtes in centimeters",
+        "Gebruik de relatie 100 cm = 1 m",
+        "Schat lengtes in cm en m",
+        "Kies de juiste eenheid voor een meting"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De klas wil weten hoe groot iedereen is. Welke eenheid gebruik je? En hoe meet je dat precies?",
+        "kernvraag": "Waarom gebruiken we meters en centimeters — waarom niet gewoon altijd centimeters?",
+        "ontdekkingsdoel": "Grote lengtes meten in meters is handiger — maar voor kleine dingen heb je centimeters nodig",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "eenheid": ["centimeters", "meters", "omzetten"],
+          "context": ["lichaamslengte", "kamer opmeten", "raam", "schoolplein"],
+          "representatie": ["liniaal", "meetlint", "schatting + meting"]
+        },
+        "hints": [
+          "Zet de nul van de liniaal precies aan het begin",
+          "100 cm is hetzelfde als 1 m",
+          "Welke eenheid is handiger hier?"
+        ]
+      }
+    },
+    {
+      "id": "PO-MEE-05",
+      "titel": "Geld: rekenen met euro's en centen",
+      "domein": "Meten",
+      "tier": "PO-2",
+      "groep": [3, 4],
+      "slo_kerndoel": "De leerling leert rekenen met geld",
+      "vereist": ["PO-BEW-04"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Herken eurobiljetten en -munten",
+        "Tel geldbedragen bij elkaar op",
+        "Bereken wisselgeld",
+        "Werk met kommagetallen voor euro's en centen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Op de schoolmarkt kost een broodje €1,50 en een pakje sap €0,75. Je hebt €5. Wat kun je kopen en wat krijg je terug?",
+        "kernvraag": "Hoe weet je of je genoeg geld bij je hebt zonder alles precies uit te rekenen?",
+        "ontdekkingsdoel": "Afronden en schatten helpt je snel checken of je genoeg hebt — exacte berekening doe je pas daarna",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "bedrag": ["ronde bedragen", "centen erbij", "wisselgeld"],
+          "context": ["schoolmarkt", "bakker", "kiosk", "sportkantine"],
+          "representatie": ["fysiek geld", "prijskaartjes", "kassabon"]
+        },
+        "hints": [
+          "Rond de prijzen eerst af",
+          "Hoeveel geef je uit in totaal?",
+          "Hoeveel krijg je terug? Trek het van je betaalde bedrag af"
+        ]
+      }
+    },
+    {
+      "id": "PO-GET-06",
+      "titel": "Grote getallen tot 1.000.000",
+      "domein": "Getallen",
+      "tier": "PO-3",
+      "groep": [5, 6],
+      "slo_kerndoel": "De leerling leert grote getallen lezen, schrijven en begrijpen",
+      "vereist": ["PO-GET-05"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Lees en schrijf getallen tot 1.000.000",
+        "Begrijp de klassen: eenheden, duizendtallen, miljoentallen",
+        "Rond af op tientallen, honderdtallen, duizendtallen",
+        "Schat en vergelijk grote getallen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een middelgrote stad heeft 347.582 inwoners. Een andere stad 98.450. Welke is groter? En hoeveel mensen wonen er samen?",
+        "kernvraag": "Hoe lees je een getal van zes cijfers zonder te struikelen?",
+        "ontdekkingsdoel": "Grote getallen zijn opgebouwd in groepjes van drie — dat maakt ze leesbaar",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["tot 10.000", "tot 100.000", "tot 1.000.000"],
+          "context": ["steden", "sportstadions", "spaargeld", "afstanden"],
+          "representatie": ["tabel met klassen", "getallenlijn", "formeel"]
+        },
+        "hints": [
+          "Splits het getal in groepjes van drie van rechts",
+          "Het eerste groepje zijn de eenheden",
+          "Het tweede groepje zijn de duizendtallen"
+        ]
+      }
+    },
+    {
+      "id": "PO-BEW-07",
+      "titel": "Vermenigvuldigen met meerdere cijfers",
+      "domein": "Bewerkingen",
+      "tier": "PO-3",
+      "groep": [5, 6],
+      "slo_kerndoel": "De leerling beheerst vermenigvuldigen met twee- en driecijferige getallen",
+      "vereist": ["PO-BEW-05", "PO-GET-05"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Vermenigvuldig twee- en driecijferige getallen",
+        "Gebruik het grid-model (rechthoeksmodel)",
+        "Bereken via het standaard algoritme",
+        "Schat de uitkomst voor je rekent"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een sporthal heeft 24 rijen met elk 36 stoelen. Hoeveel bezoekers passen er?",
+        "kernvraag": "Hoe reken je 24×36 zonder een rekenmachine?",
+        "ontdekkingsdoel": "24×36 kun je splitsen in (20+4)×(30+6) — vier deelproducten die je optelt",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["2×2 cijferig", "3×1 cijferig", "3×2 cijferig"],
+          "context": ["sporthal", "vliegveld", "fabriek", "theater"],
+          "representatie": ["grid-model", "kolomsgewijze berekening", "formeel algoritme"]
+        },
+        "hints": [
+          "Splits beide getallen in tientallen en eenheden",
+          "Teken een rechthoek en verdeel hem in 4 vlakken",
+          "Bereken elk vlak apart en tel op"
+        ]
+      }
+    },
+    {
+      "id": "PO-BEW-08",
+      "titel": "Lang delen",
+      "domein": "Bewerkingen",
+      "tier": "PO-3",
+      "groep": [5, 6],
+      "slo_kerndoel": "De leerling beheerst staartdelen",
+      "vereist": ["PO-BEW-06", "PO-BEW-07"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Deel drie- en viercijferige getallen door eencijferige getallen",
+        "Deel door twee- en driecijferige getallen",
+        "Begrijp rest bij deling",
+        "Kies handig: staartdelen of een andere methode"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een school bestelt 756 kleurpotloden. Ze worden eerlijk verdeeld over 9 klassen. Hoeveel krijgt elke klas?",
+        "kernvraag": "Wat doe je met de rest? Is een rest altijd een probleem?",
+        "ontdekkingsdoel": "Staartdelen is systematisch schatwerk: je schat het grootste stuk, trekt af, en herhaalt",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "getalbereik": ["driecijferig ÷ eencijferig", "viercijferig ÷ eencijferig", "met rest"],
+          "context": ["school", "fabriek", "sportwedstrijd", "organisatie"],
+          "representatie": ["informeel splitsen", "staartdelen formeel"]
+        },
+        "hints": [
+          "Hoeveel keer past het kleine getal in het eerste deel?",
+          "Schrijf het op, trek af",
+          "Haal het volgende cijfer naar beneden"
+        ]
+      }
+    },
+    {
+      "id": "PO-BRE-01",
+      "titel": "Breuken als deel van een geheel",
+      "domein": "Breuken & Verhoudingen",
+      "tier": "PO-3",
+      "groep": [5],
+      "slo_kerndoel": "De leerling leert breuken begrijpen als deel van een geheel",
+      "vereist": ["PO-BEW-06"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Begrijp teller en noemer",
+        "Representeer breuken als deel van een figuur",
+        "Representeer breuken op een getallenlijn",
+        "Herken equivalente breuken (½ = 2/4)"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een chocoladereep heeft 12 stukjes. Jij eet er 4. Welk deel van de reep heb je gegeten?",
+        "kernvraag": "Is 4/12 hetzelfde als 1/3? Hoe bewijs je dat zonder te rekenen?",
+        "ontdekkingsdoel": "Een breuk zegt hoeveel gelijke delen van een geheel je hebt — en je kunt hetzelfde deel op verschillende manieren opschrijven",
+        "verboden_contexten": ["pizza", "taart"],
+        "tweakparameters": {
+          "noemer": ["halven", "kwarten", "derde", "vijfde", "tiende"],
+          "context": ["chocoladereep", "touw", "waterstand", "tijd", "geld"],
+          "representatie": ["figuur inkleuren", "getallenlijn", "formele notatie"]
+        },
+        "hints": [
+          "In hoeveel gelijke delen is het geheel verdeeld? Dat is de noemer",
+          "Hoeveel van die delen neem je? Dat is de teller",
+          "Kun je beide boven en onder door hetzelfde getal delen?"
+        ]
+      }
+    },
+    {
+      "id": "PO-BRE-02",
+      "titel": "Breuken vergelijken en ordenen",
+      "domein": "Breuken & Verhoudingen",
+      "tier": "PO-3",
+      "groep": [5, 6],
+      "slo_kerndoel": "De leerling leert breuken vergelijken",
+      "vereist": ["PO-BRE-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Vergelijk breuken met gelijke noemer",
+        "Vergelijk breuken met gelijke teller",
+        "Maak gelijknamig om te vergelijken",
+        "Orden breuken op een getallenlijn"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Twee hardlopers. De een heeft 3/5 van het parcours gelopen, de ander 4/7. Wie is verder?",
+        "kernvraag": "Hoe vergelijk je breuken als de noemer anders is?",
+        "ontdekkingsdoel": "Je kunt breuken alleen eerlijk vergelijken als ze dezelfde 'eenheid' hebben — gelijknamig maken",
+        "verboden_contexten": ["pizza", "taart"],
+        "tweakparameters": {
+          "vergelijktype": ["gelijke noemer", "gelijke teller", "gelijknamig maken"],
+          "context": ["hardlopen", "waterreservoir", "spaargeld", "project"],
+          "representatie": ["getallenlijn", "breukenmuur", "formeel"]
+        },
+        "hints": [
+          "Welke noemer kunnen ze allebei hebben?",
+          "Vermenigvuldig teller en noemer met hetzelfde getal",
+          "Nu kun je de tellers vergelijken"
+        ]
+      }
+    },
+    {
+      "id": "PO-BRE-03",
+      "titel": "Breuken optellen en aftrekken",
+      "domein": "Breuken & Verhoudingen",
+      "tier": "PO-3",
+      "groep": [6],
+      "slo_kerndoel": "De leerling leert breuken optellen en aftrekken",
+      "vereist": ["PO-BRE-02"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Tel breuken op met gelijke noemer",
+        "Maak gelijknamig voor optelling/aftrekking",
+        "Vereenvoudig de uitkomst",
+        "Tel gemengde getallen op en af"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een recept vraagt 2/3 kopje melk en 1/4 kopje room. Hoeveel vloeistof is dat in totaal?",
+        "kernvraag": "Waarom kun je 2/3 + 1/4 niet gewoon de tellers en noemers optellen?",
+        "ontdekkingsdoel": "Je telt alleen dingen op die dezelfde eenheid hebben — breuken ook",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "noemers": ["gelijk", "één veelvoud van de ander", "willekeurig"],
+          "context": ["koken", "verf mengen", "afstand", "tijd"],
+          "representatie": ["staafmodel", "getallenlijn", "formeel"]
+        },
+        "hints": [
+          "Wat is de kleinste noemer die beiden passen?",
+          "Schrijf beide breuken om naar die noemer",
+          "Nu kun je de tellers optellen"
+        ]
+      }
+    },
+    {
+      "id": "PO-BRE-04",
+      "titel": "Verhoudingen",
+      "domein": "Breuken & Verhoudingen",
+      "tier": "PO-3",
+      "groep": [6],
+      "slo_kerndoel": "De leerling leert verhoudingen begrijpen en gebruiken",
+      "vereist": ["PO-BRE-01", "PO-BEW-06"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Begrijp verhouding als relatieve vergelijking",
+        "Schrijf verhoudingen op (a:b of a/b)",
+        "Los verhoudingsvraagstukken op",
+        "Gebruik de verhoudingtabel"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Voor limonade gebruik je 1 deel siroop op 4 delen water. Hoeveel siroop heb je nodig voor 20 glazen?",
+        "kernvraag": "Wat verandert er als je de hoeveelheid verdubbelt? En wat blijft hetzelfde?",
+        "ontdekkingsdoel": "Een verhouding blijft gelijk als je beide kanten met hetzelfde vermenigvuldigt",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "verhouding": ["1:2", "1:4", "2:3", "3:5"],
+          "context": ["limonade", "verf", "kaart en schaal", "recept"],
+          "representatie": ["verhoudingstabel", "dubbele getallenlijn", "formeel"]
+        },
+        "hints": [
+          "Maak een tabel met de verhouding",
+          "Vermenigvuldig beide kanten gelijk",
+          "Wat zijn de missing values in de tabel?"
+        ]
+      }
+    },
+    {
+      "id": "PO-MEE-06",
+      "titel": "Oppervlakte en omtrek",
+      "domein": "Meten",
+      "tier": "PO-3",
+      "groep": [5, 6],
+      "slo_kerndoel": "De leerling leert oppervlakte en omtrek berekenen",
+      "vereist": ["PO-BEW-05", "PO-MEE-04"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Onderscheid oppervlakte van omtrek",
+        "Bereken omtrek van rechthoek en vierkant",
+        "Bereken oppervlakte door tellen en via formule",
+        "Los praktische oppervlakte- en omtrekproblemen op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De schooltuin heeft een rechthoekig bed van 4 m lang en 3 m breed. We willen het omheinen met hout én het beplanten. Hoeveel hout en hoeveel aarde heb je nodig?",
+        "kernvraag": "Kun je een figuur hebben met een grote omtrek maar kleine oppervlakte?",
+        "ontdekkingsdoel": "Omtrek en oppervlakte zijn onafhankelijk van elkaar — je kunt ze niet van elkaar afleiden",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "vorm": ["vierkant", "rechthoek", "samengestelde figuur"],
+          "context": ["tuin", "vloer", "schoolplein", "poster", "kamer"],
+          "representatie": ["ruitjespapier tellen", "formule l×b", "praktisch meten"]
+        },
+        "hints": [
+          "Omtrek: tel alle zijden bij elkaar op",
+          "Oppervlakte: hoeveel vakjes passen erin?",
+          "Voor een rechthoek: lengte × breedte"
+        ]
+      }
+    },
+    {
+      "id": "PO-GEO-02",
+      "titel": "Ruimtelijk inzicht: boven-, voor- en zijaanzicht",
+      "domein": "Meetkunde",
+      "tier": "PO-3",
+      "groep": [5, 6],
+      "slo_kerndoel": "De leerling ontwikkelt ruimtelijk inzicht",
+      "vereist": ["PO-GEO-01"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Teken bovenaanzicht van een 3D-opstelling",
+        "Herken voor-, zij- en bovenaanzicht",
+        "Bouw een 3D-figuur na vanuit drie aanzichten",
+        "Gebruik coördinaten op een plattegrond"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Je hebt een foto van de school van bovenaf (Google Maps). Herken je welk gebouw welk lokaal is?",
+        "kernvraag": "Hoe tekent een architect een gebouw dat hij nog moet bouwen?",
+        "ontdekkingsdoel": "Een 3D-object kun je vanuit verschillende richtingen bekijken — elk aanzicht geeft andere informatie",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["blokken stapelen", "plattegrond school", "maquette", "meubels in een kamer"],
+          "aanzicht": ["bovenaanzicht", "vooraanzicht", "zijaanzicht", "combinatie"]
+        },
+        "hints": [
+          "Kijk recht van boven naar beneden — wat zie je?",
+          "Welke zijden zijn zichtbaar van voren?",
+          "Teken elke laag apart"
+        ]
+      }
+    },
+    {
+      "id": "PO-GET-07",
+      "titel": "Negatieve getallen",
+      "domein": "Getallen",
+      "tier": "PO-4",
+      "groep": [7, 8],
+      "slo_kerndoel": "De leerling leert negatieve getallen begrijpen en gebruiken",
+      "vereist": ["PO-GET-06", "PO-BEW-04"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Begrijp negatieve getallen in context",
+        "Orden getallen inclusief negatieve getallen op de getallenlijn",
+        "Bereken met negatieve getallen in context"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De temperatuur was gisteren -3°C en stijgt vandaag met 8 graden. Wat is de temperatuur nu?",
+        "kernvraag": "Wat betekent het als je een negatief getal hebt — heb je dan 'minder dan niks'?",
+        "ontdekkingsdoel": "Negatieve getallen zijn niet 'niets' — ze geven richting aan (schuld, kou, diepte)",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["temperatuur", "schulden", "zeeniveau", "lift", "tijdzone"],
+          "getalbereik": ["-10 tot 10", "-50 tot 50"],
+          "representatie": ["thermometer", "getallenlijn", "formeel"]
+        },
+        "hints": [
+          "Teken de getallenlijn en markeer nul",
+          "Negatief is links van nul",
+          "Optellen gaat naar rechts, aftrekken naar links"
+        ]
+      }
+    },
+    {
+      "id": "PO-GET-08",
+      "titel": "Decimale getallen",
+      "domein": "Getallen",
+      "tier": "PO-4",
+      "groep": [7],
+      "slo_kerndoel": "De leerling leert decimale getallen begrijpen en gebruiken",
+      "vereist": ["PO-BRE-01", "PO-GET-05"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Begrijp tienden, honderdsten",
+        "Lees en schrijf decimale getallen",
+        "Vergelijk en order decimale getallen",
+        "Verbind decimalen aan breuken (0,5 = ½)"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een hardloper finisht in 12,7 seconden, de ander in 12,45 seconden. Wie is sneller?",
+        "kernvraag": "Is 12,45 groter dan 12,7 omdat 45 groter is dan 7?",
+        "ontdekkingsdoel": "Decimale getallen werken als het positiestelsel — maar nu rechts van de komma",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "precisie": ["één decimaal", "twee decimalen"],
+          "context": ["sport tijden", "temperatuur", "geld", "gewicht"],
+          "representatie": ["tabel tienden/honderdsten", "getallenlijn", "formeel"]
+        },
+        "hints": [
+          "Kijk eerst naar de cijfers voor de komma",
+          "Pas als die gelijk zijn, kijk je naar de tienden",
+          "Schrijf zo nodig een nul bij om te vergelijken: 12,70 vs 12,45"
+        ]
+      }
+    },
+    {
+      "id": "PO-BRE-05",
+      "titel": "Procenten",
+      "domein": "Breuken & Verhoudingen",
+      "tier": "PO-4",
+      "groep": [7, 8],
+      "slo_kerndoel": "De leerling leert procenten begrijpen en berekenen",
+      "vereist": ["PO-BRE-01", "PO-GET-08"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Begrijp procent als 'per honderd'",
+        "Bereken percentages van een getal",
+        "Verbind procent, breuk en decimaal",
+        "Los praktische procentvraagstukken op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "In de uitverkoop is alles 30% korting. Een jas kost normaal €80. Hoeveel betaal je nu?",
+        "kernvraag": "Waarom gebruiken we procenten als we ook gewone breuken hebben?",
+        "ontdekkingsdoel": "Procenten maken vergelijken makkelijk — alles herleid naar 'per 100' is als een gemeenschappelijke noemer",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "percentage": ["10%", "25%", "50%", "75%", "willekeurig"],
+          "context": ["uitverkoop", "belasting", "cijfers op school", "enquête"],
+          "representatie": ["procentblokje van 100", "dubbele getallenlijn", "formeel"]
+        },
+        "hints": [
+          "1% van het getal = het getal gedeeld door 100",
+          "10% = tienmaal 1%",
+          "30% = 3 × 10%"
+        ]
+      }
+    },
+    {
+      "id": "PO-VRB-01",
+      "titel": "Patronen en reeksen",
+      "domein": "Verbanden & Patronen",
+      "tier": "PO-3",
+      "groep": [5, 6],
+      "slo_kerndoel": "De leerling leert patronen herkennen, beschrijven en voortzetten",
+      "vereist": ["PO-BEW-05"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Herken en zet reken- en vormenpatronen voort",
+        "Beschrijf de regel van een patroon",
+        "Onderscheid groeiende en herhalende patronen",
+        "Verbind patronen aan eenvoudige formules"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een theateroppassing bouwt stoelrijen: rij 1 heeft 5 stoelen, rij 2 heeft 8, rij 3 heeft 11. Hoeveel stoelen heeft rij 10?",
+        "kernvraag": "Moet je alle rijen uitrekenen, of kun je de regel ontdekken?",
+        "ontdekkingsdoel": "Een patroon heeft een regel — als je die vindt, kun je elk volgend getal berekenen",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "patroontype": ["optellen", "vermenigvuldigen", "combinatie"],
+          "context": ["stoelen", "tegels", "groeiende figuren", "spaargeld"],
+          "representatie": ["tabel", "figuur", "formule als...dan..."]
+        },
+        "hints": [
+          "Wat verandert er elke keer?",
+          "Met hoeveel gaat het omhoog?",
+          "Vul de tabel in en zoek de regel"
+        ]
+      }
+    },
+    {
+      "id": "PO-VRB-02",
+      "titel": "Tabellen en grafieken lezen en maken",
+      "domein": "Verbanden & Patronen",
+      "tier": "PO-4",
+      "groep": [6, 7, 8],
+      "slo_kerndoel": "De leerling leert informatie weergeven in tabellen en grafieken",
+      "vereist": ["PO-VRB-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Lees gegevens uit tabellen, staven- en lijngrafieken",
+        "Kies de juiste grafiekvorm voor gegevens",
+        "Maak een grafiek bij een tabel",
+        "Trek conclusies uit een grafiek"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De klas meet elke dag de temperatuur op het schoolplein. Na twee weken willen ze laten zien hoe de temperatuur veranderde. Welk type grafiek kies je?",
+        "kernvraag": "Waarom laat een lijndiagram verandering beter zien dan een staafdiagram?",
+        "ontdekkingsdoel": "Verschillende grafieken vertellen verschillende verhalen — de keuze van het type is een communicatiebeslissing",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "grafiektype": ["staafdiagram", "lijndiagram", "cirkeldiagram"],
+          "context": ["temperatuur", "enquête klas", "groei plant", "sportresultaten"],
+          "representatie": ["tabel invullen", "grafiek tekenen", "conclusie trekken"]
+        },
+        "hints": [
+          "Wat staat op de x-as? Wat op de y-as?",
+          "Is het een tijdsverloop of een vergelijking?",
+          "Welke grafiek laat dat het beste zien?"
+        ]
+      }
+    },
+    {
+      "id": "PO-MEE-07",
+      "titel": "Klok lezen tot op minuten en tijdsduur",
+      "domein": "Meten",
+      "tier": "PO-3",
+      "groep": [4, 5],
+      "slo_kerndoel": "De leerling leert de klok nauwkeurig aflezen en tijdsduur berekenen",
+      "vereist": ["PO-MEE-03"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Lees de klok af tot op minuten",
+        "Bereken tijdsduur (van...tot...)",
+        "Reken met tijden (optellen en aftrekken)",
+        "Werk met 24-uursklok"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De trein vertrekt om 14:37 en de reis duurt 1 uur en 48 minuten. Hoe laat kom je aan?",
+        "kernvraag": "Waarom klopt 14:37 + 1:48 = 16:25 niet, maar wel 16:25?",
+        "ontdekkingsdoel": "Tijd werkt niet decimaal — een uur heeft 60 minuten, niet 100",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "nauwkeurigheid": ["kwartieren", "5 minuten", "1 minuut"],
+          "context": ["trein", "recept", "sport", "les"],
+          "representatie": ["tijdlijn", "analoge klok", "24-uursklok digitaal"]
+        },
+        "hints": [
+          "Gebruik een tijdlijn",
+          "Spring eerst naar het volgende uur",
+          "Dan de resterende minuten erbij"
+        ]
+      }
+    },
+    {
+      "id": "VO-GET-01",
+      "titel": "Getallenkennis: gehele getallen en rationale getallen",
+      "domein": "Getallen",
+      "tier": "VO-1",
+      "leerjaar": [1, 2],
+      "niveau": ["vmbo-b", "vmbo-k"],
+      "slo_kerndoel": "De leerling verdiept kennis van getallen inclusief negatieve en rationale getallen",
+      "vereist": ["PO-GET-07", "PO-GET-08", "PO-BRE-05"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Reken met negatieve getallen",
+        "Verbind breuken, decimalen en procenten",
+        "Orden rationale getallen op de getallenlijn",
+        "Los contextproblemen op met rationale getallen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Je bankrekening staat op -€45. Je stort €120. Hoeveel heb je nu? En als de bank 2% rente rekent over je schuld per maand — hoeveel schuld groeit er bij?",
+        "kernvraag": "Hoe werkt rente op een schuld anders dan rente op spaargeld?",
+        "ontdekkingsdoel": "Procenten, breuken en decimalen zijn drie talen voor hetzelfde concept — en in de praktijk gebruik je ze door elkaar",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["bankrekening", "sport statistieken", "kortingen", "enquêtes"],
+          "representatie": ["getallenlijn", "tabel", "formeel"]
+        },
+        "hints": [
+          "Teken de getallenlijn en markeer je beginpunt",
+          "Positief = meer hebben, negatief = schuld",
+          "1% = het getal ÷ 100"
+        ]
+      }
+    },
+    {
+      "id": "VO-VRB-01",
+      "titel": "Verbanden: tabellen, grafieken en formules",
+      "domein": "Verbanden & Patronen",
+      "tier": "VO-1",
+      "leerjaar": [1, 2],
+      "niveau": ["vmbo-b", "vmbo-k", "vmbo-tl"],
+      "slo_kerndoel": "De leerling leert verbanden beschrijven met tabellen, grafieken en formules",
+      "vereist": ["PO-VRB-02"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Beschrijf verbanden tussen twee grootheden",
+        "Ga van tabel naar grafiek naar formule",
+        "Gebruik de formule y = ax + b intuïtief",
+        "Interpreteer de betekenis van getallen in een formule"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een taxibedrijf rekent €2,50 instaptarief plus €1,80 per kilometer. Maak een tabel, een grafiek en een formule.",
+        "kernvraag": "Wat betekent het getal 2,50 in de formule? En het getal 1,80?",
+        "ontdekkingsdoel": "In een lineair verband is er een startwaardes en een vaste toename — die kun je zien in de tabel, grafiek én formule",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["taxi", "telefoonabonnement", "huur", "energiekosten"],
+          "representatie": ["tabel invullen", "grafiek tekenen", "formule opstellen"]
+        },
+        "hints": [
+          "Wat kost het als je 0 km rijdt?",
+          "Hoeveel stijgt de prijs per extra km?",
+          "Schrijf het als: prijs = ... + ... × km"
+        ]
+      }
+    },
+    {
+      "id": "VO-MEE-01",
+      "titel": "Meten: oppervlakte en inhoud",
+      "domein": "Meten",
+      "tier": "VO-1",
+      "leerjaar": [1, 2],
+      "niveau": ["vmbo-b", "vmbo-k"],
+      "slo_kerndoel": "De leerling leert oppervlakte en inhoud berekenen van ruimtelijke figuren",
+      "vereist": ["PO-MEE-06", "PO-BEW-07"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Bereken oppervlakte van driehoeken en parallelogrammen",
+        "Bereken inhoud van balken en cilinders",
+        "Werk met eenheden voor oppervlakte (cm², m²) en inhoud (cm³, liter)",
+        "Los praktische meet- en berekeningsproblemen op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Je wilt een aquarium bouwen van 60×30×40 cm. Hoeveel water past erin? En hoeveel glas heb je nodig voor de wanden?",
+        "kernvraag": "Is de hoeveelheid glas voor de wanden hetzelfde als de hoeveelheid water erin?",
+        "ontdekkingsdoel": "Oppervlakte en inhoud zijn fundamenteel verschillende dingen — de ene is 2D, de andere 3D",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "figuur": ["rechthoek", "driehoek", "balk", "cilinder"],
+          "context": ["aquarium", "zwembad", "verpakking", "silo"],
+          "representatie": ["tekening met afmetingen", "formule", "eenheden omzetten"]
+        },
+        "hints": [
+          "Oppervlakte: 2D → oppervlak van de zijkanten",
+          "Inhoud: 3D → wat erin past",
+          "Cilinder: inhoud = π × r² × hoogte"
+        ]
+      }
+    },
+    {
+      "id": "VO-GEO-01",
+      "titel": "Meetkunde: Pythagoras",
+      "domein": "Meetkunde VO",
+      "tier": "VO-2",
+      "leerjaar": [2, 3],
+      "niveau": ["vmbo-k", "vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert de stelling van Pythagoras begrijpen en toepassen",
+      "vereist": ["VO-MEE-01", "PO-GEO-02"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Begrijp de relatie a²+b²=c² via oppervlakte",
+        "Bereken de ontbrekende zijde van een rechthoekige driehoek",
+        "Pas Pythagoras toe in praktische situaties",
+        "Herken wanneer Pythagoras van toepassing is"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een ladder van 5 meter staat tegen een muur. De voet staat 2 meter van de muur. Hoe hoog reikt de ladder?",
+        "kernvraag": "Is er een manier om dit te weten zonder te meten?",
+        "ontdekkingsdoel": "De drie kwadraten op de zijden van een rechthoekige driehoek hebben een vaste relatie — dat is geen toeval",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "onbekende": ["schuine zijde", "rechthoekszijde"],
+          "context": ["ladder", "diagonaal van scherm", "boogschieten", "navigatie"],
+          "representatie": ["visueel met kwadraten", "berekening", "formeel bewijs"]
+        },
+        "hints": [
+          "Welke zijde is de schuine (tegenover de rechte hoek)?",
+          "Vul in: a²+b²=c²",
+          "Vergeet de wortel niet aan het einde"
+        ]
+      }
+    },
+    {
+      "id": "VO-ALG-01",
+      "titel": "Algebra: variabelen en eenvoudige vergelijkingen",
+      "domein": "Algebra",
+      "tier": "VO-2",
+      "leerjaar": [1, 2],
+      "niveau": ["vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert werken met variabelen en eenvoudige vergelijkingen",
+      "vereist": ["PO-VRB-01", "VO-VRB-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Begrijp een variabele als onbekende waarde",
+        "Schrijf een situatie als vergelijking",
+        "Los eenvoudige vergelijkingen op (ax+b=c)",
+        "Controleer een oplossing door invullen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Twee vrienden hebben samen €84. De een heeft drie keer zo veel als de ander. Hoeveel heeft elk?",
+        "kernvraag": "Hoe schrijf je 'drie keer zo veel' op in een vergelijking?",
+        "ontdekkingsdoel": "Een variabele is een getal dat je nog niet weet — maar je kunt er al mee rekenen",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "vergelijkingstype": ["x+a=b", "ax=b", "ax+b=c"],
+          "context": ["geld verdelen", "leeftijden", "afstand", "scores"],
+          "representatie": ["balansmodel", "formele vergelijking", "grafisch"]
+        },
+        "hints": [
+          "Geef de onbekende een naam (bijv. x)",
+          "Schrijf op wat je weet als vergelijking",
+          "Doe aan beide kanten van de = hetzelfde"
+        ]
+      }
+    },
+    {
+      "id": "VO-ALG-02",
+      "titel": "Algebra: haakjes wegwerken en vereenvoudigen",
+      "domein": "Algebra",
+      "tier": "VO-2",
+      "leerjaar": [2, 3],
+      "niveau": ["vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert algebraïsche expressies vereenvoudigen",
+      "vereist": ["VO-ALG-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Werk haakjes weg met de distributieve eigenschap",
+        "Vereenvoudig uitdrukkingen door gelijksoortigen te combineren",
+        "Ontbind eenvoudige uitdrukkingen in factoren",
+        "Pas algebra toe in contextproblemen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een sportvereniging heeft n leden. De contributie is €3(n+5) per kwartaal. Een sponsor betaalt €2n. Wat is het nettobedrag dat de vereniging ontvangt?",
+        "kernvraag": "Waarom is 3(n+5) niet hetzelfde als 3n+5?",
+        "ontdekkingsdoel": "Haakjes zeggen 'dit hoort bij elkaar' — elk getal erin moet vermenigvuldigd worden",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "expressie": ["ax+b", "a(x+b)", "a(x+b)+cx"],
+          "context": ["sportvereniging", "fabrieksproductie", "energierekening"],
+          "representatie": ["rechthoeksmodel", "stappenplan", "formeel"]
+        },
+        "hints": [
+          "Teken een rechthoek: breedte is a, lengte is (x+b)",
+          "Bereken beide vakken apart",
+          "Tel ze op"
+        ]
+      }
+    },
+    {
+      "id": "VO-FUN-01",
+      "titel": "Lineaire functies",
+      "domein": "Functies",
+      "tier": "VO-2",
+      "leerjaar": [2, 3],
+      "niveau": ["vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert lineaire functies begrijpen, tekenen en analyseren",
+      "vereist": ["VO-VRB-01", "VO-ALG-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Schrijf een lineaire functie als y = ax + b",
+        "Interpreteer richtingscoëfficiënt en beginwaarde",
+        "Teken een lineaire functie",
+        "Bepaal snijpunten met de assen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Twee taxi-apps: App A rekent €1 + €2 per km. App B rekent €4 + €1,50 per km. Wanneer is App A goedkoper?",
+        "kernvraag": "Hoe vind je het omslagpunt zonder alle waarden te berekenen?",
+        "ontdekkingsdoel": "Lineaire functies zijn rechte lijnen — de richtingscoëfficiënt is de helling, en snijpunten zijn de antwoorden op 'wanneer zijn ze gelijk'",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["taxi", "telefoonabonnement", "sparen", "productiekosten"],
+          "representatie": ["tabel", "grafiek tekenen", "formule", "snijpunt berekenen"]
+        },
+        "hints": [
+          "Schrijf beide als y = ax + b",
+          "Wanneer zijn ze gelijk? Stel gelijk aan elkaar",
+          "Teken beiden in één grafiek — waar snijden ze?"
+        ]
+      }
+    },
+    {
+      "id": "VO-STA-01",
+      "titel": "Statistiek: gemiddelde, mediaan en modus",
+      "domein": "Statistiek & Kansen",
+      "tier": "VO-2",
+      "leerjaar": [1, 2],
+      "niveau": ["vmbo-b", "vmbo-k", "vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert kengetallen van een verdeling berekenen en interpreteren",
+      "vereist": ["PO-VRB-02"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Bereken gemiddelde, mediaan en modus",
+        "Kies het juiste kengetal voor een situatie",
+        "Interpreteer kengetallen kritisch",
+        "Herken wanneer een kengetal misleidend is"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "10 werknemers verdienen: 5 personen €2.000, 4 personen €2.500, 1 directeur €20.000. Wat is het 'gemiddelde salaris'? Is dat een eerlijk beeld?",
+        "kernvraag": "Wanneer liegt een gemiddelde?",
+        "ontdekkingsdoel": "Gemiddelde, mediaan en modus geven elk een ander antwoord op dezelfde vraag — welke je kiest is een keuze met gevolgen",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "datasetkenmerk": ["symmetrisch", "scheef met uitbijter", "bimodaal"],
+          "context": ["salarissen", "cijfers op school", "sportprestaties", "enquête"],
+          "representatie": ["dotplot", "staafdiagram", "tabel", "formeel berekenen"]
+        },
+        "hints": [
+          "Gemiddelde: tel alles op en deel door het aantal",
+          "Mediaan: orden alle getallen, neem het middelste",
+          "Modus: welk getal komt het vaakst voor?"
+        ]
+      }
+    },
+    {
+      "id": "VO-STA-02",
+      "titel": "Kansen: eenvoudige kansrekening",
+      "domein": "Statistiek & Kansen",
+      "tier": "VO-2",
+      "leerjaar": [2, 3],
+      "niveau": ["vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert kansen berekenen en interpreteren",
+      "vereist": ["VO-STA-01", "PO-BRE-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Begrijp kans als breuk (gunstig/totaal)",
+        "Bereken kans van enkelvoudige en samengestelde gebeurtenissen",
+        "Gebruik een boomdiagram",
+        "Onderscheid theoretische en empirische kans"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "In een zak zitten 4 rode en 6 blauwe knikkers. Je trekt er twee, zonder terugleggen. Wat is de kans dat ze allebei rood zijn?",
+        "kernvraag": "Verandert de kans als je al één hebt getrokken? Waarom wel of niet?",
+        "ontdekkingsdoel": "Kansen van opeenvolgende gebeurtenissen vermenigvuldig je — maar alleen als ze onafhankelijk zijn",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "kansmethode": ["enkelvoudig", "met vervanging", "zonder vervanging"],
+          "context": ["knikkers trekken", "kaartspel", "steekproef", "loterij"],
+          "representatie": ["boomdiagram", "kansformule", "frequentietabel"]
+        },
+        "hints": [
+          "Maak een boomdiagram",
+          "Schrijf bij elke tak de kans",
+          "Vermenigvuldig de kansen langs een pad"
+        ]
+      }
+    },
+    {
+      "id": "VO-FUN-02",
+      "titel": "Kwadratische functies",
+      "domein": "Functies",
+      "tier": "VO-3",
+      "leerjaar": [3, 4],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert kwadratische functies analyseren",
+      "vereist": ["VO-FUN-01", "VO-ALG-02"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Herken en schets de parabool",
+        "Bepaal top, snijpunten en symmetrieas",
+        "Schrijf in top- en standaardvorm",
+        "Los kwadratische vergelijkingen op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een bal wordt omhoog gegooid. De hoogte in meters na t seconden is h = -5t² + 20t + 2. Hoe hoog komt de bal? Hoe lang is hij in de lucht?",
+        "kernvraag": "Waarom is de top de plek waar de bal het hoogst is — en niet het snijpunt met de x-as?",
+        "ontdekkingsdoel": "Een kwadratische functie heeft een top (maximum of minimum) — dat is het punt waar de functie van richting verandert",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["worp", "winst maximaliseren", "brug", "val"],
+          "representatie": ["grafiek tekenen", "topvorm berekenen", "nulpunten"],
+          "aanpak": ["grafisch", "algebraïsch via abc-formule"]
+        },
+        "hints": [
+          "Top: x = -b/2a",
+          "Vul x terug in voor de maximale hoogte",
+          "Nulpunten: los h=0 op"
+        ]
+      }
+    },
+    {
+      "id": "VO-FUN-03",
+      "titel": "Exponentiële functies en groei",
+      "domein": "Functies",
+      "tier": "VO-3",
+      "leerjaar": [4, 5],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert exponentiële verbanden herkennen en berekenen",
+      "vereist": ["VO-FUN-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Herken exponentiële groei en afname",
+        "Schrijf als f(t) = a · g^t",
+        "Bereken verdubbelingstijd en halfwaardetijd",
+        "Gebruik logaritmen om t te berekenen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een sociale media post wordt gedeeld: elke dag deelt elke persoon het met 3 anderen. Op dag 1 bereik je 3 mensen. Hoeveel op dag 10? En wanneer bereik je 1 miljoen mensen?",
+        "kernvraag": "Waarom voelt exponentiële groei in het begin traag en dan ineens ontzettend snel?",
+        "ontdekkingsdoel": "Bij exponentiële groei vermenigvuldig je elke stap — dat lijkt langzaam te beginnen maar overtreft lineaire groei altijd",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "groeifactor": ["verdubbeling", "halvering", "willekeurig g>1", "willekeurig g<1"],
+          "context": ["social media", "bevolkingsgroei", "bacteriën", "rente", "radioactief verval"],
+          "representatie": ["tabel", "grafiek", "formule", "logaritme"]
+        },
+        "hints": [
+          "Schrijf een tabel voor de eerste paar stappen",
+          "Wat is de groeifactor?",
+          "f(t) = a · g^t — vul in en los op"
+        ]
+      }
+    },
+    {
+      "id": "VO-ALG-03",
+      "titel": "Stelsels van vergelijkingen",
+      "domein": "Algebra",
+      "tier": "VO-3",
+      "leerjaar": [3, 4],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert stelsels van vergelijkingen oplossen",
+      "vereist": ["VO-ALG-01", "VO-FUN-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Los stelsels op via substitutie",
+        "Los stelsels op via eliminatie",
+        "Interpreteer stelsels grafisch als snijpunt",
+        "Los stelsels op in context"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een theater verkoopt volwassenenkaartjes voor €12 en kinderkaartjes voor €7. Er werden 250 kaartjes verkocht voor €2.450. Hoeveel van elk?",
+        "kernvraag": "Kun je dit oplossen met één vergelijking? Waarom heb je er twee nodig?",
+        "ontdekkingsdoel": "Twee onbekenden vragen twee vergelijkingen — één vergelijking geeft oneindig veel mogelijke antwoorden",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "methode": ["substitutie", "eliminatie", "grafisch"],
+          "context": ["theater", "winkel", "snelheid en tijd", "mengprobleeem"],
+          "representatie": ["twee grafieken tekenen", "stappenplan algebra"]
+        },
+        "hints": [
+          "Noem de onbekenden x en y",
+          "Schrijf twee aparte vergelijkingen op",
+          "Isoleer één variabele en substitueer"
+        ]
+      }
+    },
+    {
+      "id": "VO-GEO-02",
+      "titel": "Goniometrie: sinus, cosinus en tangens",
+      "domein": "Meetkunde VO",
+      "tier": "VO-3",
+      "leerjaar": [4, 5],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert goniometrische verhoudingen berekenen en toepassen",
+      "vereist": ["VO-GEO-01", "PO-BRE-04"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 15,
+      "vaardigheden": [
+        "Bereken zijden en hoeken met sin, cos en tan",
+        "Pas goniometrie toe in praktische situaties",
+        "Gebruik de eenheidscirkel",
+        "Los goniometrische vergelijkingen op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een dakdekker plaatst een goot. Het dak helt 35°. De breedte van het huis is 8 meter. Hoe lang moet de goot zijn?",
+        "kernvraag": "Welke goniometrische verhouding gebruik je als je de hoek en de aanliggende zijde weet?",
+        "ontdekkingsdoel": "Sin, cos en tan zijn verhoudingen — ze vertellen je welk deel van de schuine zijde overeenkomt met de tegenoverliggende of aanliggende zijde",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "onbekende": ["tegenoverliggende zijde", "aanliggende zijde", "schuine zijde", "hoek"],
+          "context": ["dak", "helling", "kijkhoek", "scheepvaart"],
+          "representatie": ["tekening met labels", "SOH-CAH-TOA", "rekenmachine"]
+        },
+        "hints": [
+          "Schets de situatie als rechthoekige driehoek",
+          "Markeer welke zijde je weet en welke je zoekt",
+          "SOH: sin = tegenover/schuin; CAH: cos = aanliggend/schuin"
+        ]
+      }
+    },
+    {
+      "id": "VO-FUN-04",
+      "titel": "Differentiëren: afgeleiden en richtingscoëfficiënt",
+      "domein": "Functies",
+      "tier": "VO-3",
+      "leerjaar": [4, 5],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert de afgeleide functie bepalen en interpreteren",
+      "vereist": ["VO-FUN-02", "VO-FUN-03"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 18,
+      "vaardigheden": [
+        "Begrijp de afgeleide als momentane verandering",
+        "Pas de machtsregel toe",
+        "Bereken extremen en buigpunten",
+        "Los optimaliseringsproblemen op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een verpakkingsfabrikant wil een doos van 1 liter maken. De grondstof voor de bodem kost twee keer zoveel als de zijkanten. Welke afmetingen geven de laagste kosten?",
+        "kernvraag": "Hoe weet je of een extremum een maximum of minimum is — zonder de grafiek te tekenen?",
+        "ontdekkingsdoel": "Op een extremum is de raaklijn horizontaal: f'(x) = 0 — de functie verandert daar niet van waarde",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "functieType": ["polynoom graad 2", "polynoom graad 3", "met e-macht"],
+          "context": ["optimalisering doos", "maximale winst", "snelheid en versnelling"],
+          "representatie": ["grafisch raaklijn", "algebaïsch f'(x)=0", "tweede afgeleide"]
+        },
+        "hints": [
+          "Schrijf de kostenfunctie in x",
+          "Neem de afgeleide en stel gelijk aan 0",
+          "Check of het een minimum is: f''(x) > 0?"
+        ]
+      }
+    },
+    {
+      "id": "VO-STA-03",
+      "titel": "Statistiek: normaalverdeling en steekproeven",
+      "domein": "Statistiek & Kansen",
+      "tier": "VO-3",
+      "leerjaar": [4, 5],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert de normaalverdeling begrijpen en kansen berekenen",
+      "vereist": ["VO-STA-02"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Herken normaalverdeling uit data",
+        "Begrijp gemiddelde en standaardafwijking als parameters",
+        "Bereken kansen met de normaalverdeling",
+        "Interpreteer betrouwbaarheidsinterval"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een schoenfabrikant meet de voetlengte van 10.000 volwassen vrouwen. Gemiddeld 25 cm, standaardafwijking 1,2 cm. Welk maat moet het meest gemaakt worden? Hoeveel procent heeft maat 38 (24,5-25 cm)?",
+        "kernvraag": "Waarom is de normaalverdeling klokvormig — en niet elke verdeling?",
+        "ontdekkingsdoel": "Als veel kleine onafhankelijke invloeden een meting bepalen, is de verdeling normaal — dat is een natuurwet",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["lichaamslengte", "IQ", "productiefouten", "examenscores"],
+          "vraagtype": ["kans berekenen", "grenswaarde bepalen", "steekproef interpreteren"]
+        },
+        "hints": [
+          "68% van de data ligt binnen 1σ van het gemiddelde",
+          "Gebruik de z-score: z = (x-μ)/σ",
+          "Zoek de bijbehorende kans in de tabel"
+        ]
+      }
+    },
+    {
+      "id": "VO-FUN-05",
+      "titel": "Integreren: oppervlakte onder een grafiek",
+      "domein": "Functies",
+      "tier": "VO-3",
+      "leerjaar": [5, 6],
+      "niveau": ["vwo"],
+      "slo_kerndoel": "De leerling leert integreren als anti-differentiëren en als oppervlakteberekening",
+      "vereist": ["VO-FUN-04"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 18,
+      "vaardigheden": [
+        "Bepaal de primitieve van machten en e-machten",
+        "Bereken bepaalde integralen",
+        "Interpreteer een integraal als oppervlakte",
+        "Los oppervlakteproblemen op tussen twee grafieken"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De snelheid van een auto is v(t) = 3t² + 2t meter per seconde. Hoeveel meter heeft de auto afgelegd in de eerste 5 seconden?",
+        "kernvraag": "Hoe bereken je de totale afstand als de snelheid constant verandert?",
+        "ontdekkingsdoel": "Integreren is de omgekeerde bewerking van differentiëren — en het geeft de oppervlakte onder de grafiek",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "functieType": ["polynoom", "e-macht", "combinatie"],
+          "context": ["afstand uit snelheid", "verbruik uit verbruikssnelheid", "oppervlakte figuur"],
+          "representatie": ["grafisch met oppervlakte", "primitieve bepalen", "grenzen invullen"]
+        },
+        "hints": [
+          "De primitieve van xⁿ is xⁿ⁺¹/(n+1)",
+          "Bepaalde integraal: vul boven- en ondergrens in en trek af",
+          "Oppervlakte onder x-as telt negatief mee"
+        ]
+      }
+    },
+    {
+      "id": "PO-GEO-03",
+      "titel": "Vormen herkennen (3D)",
+      "domein": "Meetkunde",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert ruimtelijke figuren herkennen en benoemen",
+      "vereist": ["PO-GEO-01"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 5,
+      "vaardigheden": [
+        "Herken en benoem: bol, kubus, cilinder, kegel, piramide",
+        "Koppel 3D-vormen aan objecten in de omgeving",
+        "Beschrijf het verschil tussen 2D en 3D"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Op het aanrecht staan een blikje soep, een doos cornflakes en een bal. Welke wiskundige vormen herken je?",
+        "kernvraag": "Wat is het verschil tussen een cirkel en een bol?",
+        "ontdekkingsdoel": "3D-vormen zijn niet plat — ze nemen ruimte in en hebben vlakken, ribben en hoekpunten",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["keuken", "speelgoed", "bouwwerk", "verpakkingen"],
+          "representatie": ["fysieke objecten", "foto's", "tekening"]
+        },
+        "hints": [
+          "Hoeveel vlakken heeft het?",
+          "Kun je het laten rollen?",
+          "Heeft het scherpe hoeken of ribben?"
+        ]
+      }
+    },
+    {
+      "id": "PO-GET-09",
+      "titel": "Sorteren en classificeren",
+      "domein": "Getallen",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert objecten sorteren op één of meer kenmerken",
+      "vereist": ["PO-GET-01"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 4,
+      "vaardigheden": [
+        "Sorteer objecten op één kenmerk (kleur, vorm, grootte)",
+        "Sorteer op twee kenmerken tegelijk",
+        "Tel en vergelijk groepen na het sorteren"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "In de speelhoek liggen allerlei bouwblokjes door elkaar. Hoe zou jij ze opruimen?",
+        "kernvraag": "Kun je dezelfde blokjes op meer dan één manier sorteren?",
+        "ontdekkingsdoel": "Dezelfde verzameling kan op meerdere manieren gesorteerd worden — de regel bepaal jij",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "kenmerken": ["kleur", "vorm", "grootte", "twee kenmerken"],
+          "context": ["bouwblokjes", "sokken", "fruit", "wasserij"]
+        },
+        "hints": [
+          "Kies één eigenschap waarop je sorteert",
+          "Leg alle gelijken bij elkaar",
+          "Welke eigenschap neem je als je er twee gebruikt?"
+        ]
+      }
+    },
+    {
+      "id": "PO-VRB-03",
+      "titel": "Vroege patronen: herhaling en afwisseling",
+      "domein": "Verbanden & Patronen",
+      "tier": "PO-1",
+      "groep": [1, 2],
+      "slo_kerndoel": "De leerling leert herhalende patronen herkennen en voortzetten",
+      "vereist": ["PO-GET-09"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 4,
+      "vaardigheden": [
+        "Herken herhalende patronen (ABAB, ABCABC)",
+        "Zet een patroon voort",
+        "Maak een eigen herhalend patroon"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De vloertegels in de gang zijn afwisselend wit en grijs. Welke kleur is de 13e tegel?",
+        "kernvraag": "Moet je alle tegels tekenen om de 13e te weten?",
+        "ontdekkingsdoel": "Als je de herhalende eenheid kent, kun je elk element berekenen",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "patroontype": ["AB", "AAB", "ABC"],
+          "context": ["tegels", "kralen", "klapritme", "kleuren"]
+        },
+        "hints": [
+          "Welk stukje herhaalt zich?",
+          "Hoe lang is de herhalende eenheid?",
+          "Pas de deling met rest toe"
+        ]
+      }
+    },
+    {
+      "id": "PO-MEE-08",
+      "titel": "Gewicht meten: gram en kilogram",
+      "domein": "Meten",
+      "tier": "PO-2",
+      "groep": [3, 4],
+      "slo_kerndoel": "De leerling leert gewicht meten en vergelijken",
+      "vereist": ["PO-MEE-01", "PO-GET-05"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 6,
+      "vaardigheden": [
+        "Gebruik gram en kilogram als eenheden",
+        "Meet gewicht met een weegschaal",
+        "Reken om tussen gram en kilogram",
+        "Schat gewichten"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Voor een recept heb je 250 gram bloem nodig. De zak bevat 1 kilogram. Hoeveel gram blijft er over?",
+        "kernvraag": "Wanneer gebruik je gram en wanneer kilogram — waarom niet altijd hetzelfde?",
+        "ontdekkingsdoel": "Eenheden kies je op basis van grootte — 1000 gram is onhandig te zeggen als je ook 1 kg kunt zeggen",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "eenheid": ["gram", "kilogram", "omrekenen"],
+          "context": ["recept", "winkel", "bagage", "post"]
+        },
+        "hints": [
+          "1 kg = 1000 g",
+          "Gram voor lichte dingen, kg voor zware",
+          "Trek de gebruikte hoeveelheid af van de totale"
+        ]
+      }
+    },
+    {
+      "id": "PO-MEE-09",
+      "titel": "Inhoud meten: liter en milliliter",
+      "domein": "Meten",
+      "tier": "PO-2",
+      "groep": [3, 4],
+      "slo_kerndoel": "De leerling leert inhoud meten met standaardeenheden",
+      "vereist": ["PO-MEE-01", "PO-GET-05"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 6,
+      "vaardigheden": [
+        "Gebruik liter en milliliter",
+        "Lees een maatbeker af",
+        "Reken om tussen ml en l",
+        "Schat inhoud van bekende containers"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een fles frisdrank bevat 1,5 liter. Je vult 6 glazen van elk 250 ml. Hoeveel is er nog over?",
+        "kernvraag": "Past 250 ml zes keer in 1,5 liter — hoe bereken je dat zonder alles daadwerkelijk te gieten?",
+        "ontdekkingsdoel": "Inhoud rekenen werkt net zoals getallenrekenen — als je de verhouding kent, hoef je niet te meten",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "eenheid": ["milliliter", "liter", "omrekenen"],
+          "context": ["frisdrank", "medicijnen", "koken", "aquarium"]
+        },
+        "hints": [
+          "1 liter = 1000 milliliter",
+          "Bereken hoeveel ml je in totaal gebruikt",
+          "Trek dat af van het totaal"
+        ]
+      }
+    },
+    {
+      "id": "PO-BEW-09",
+      "titel": "Rekenen met geld: kommagetallen optellen en aftrekken",
+      "domein": "Bewerkingen",
+      "tier": "PO-2",
+      "groep": [4],
+      "slo_kerndoel": "De leerling leert rekenen met decimale geldbedragen",
+      "vereist": ["PO-MEE-05", "PO-GET-08"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Tel decimale bedragen op en af",
+        "Bereken wisselgeld bij aankopen",
+        "Vergelijk en orden geldbedragen",
+        "Los meerstapmse geldsommen op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Je gaat boodschappen doen met €20. Je koopt melk (€1,29), brood (€2,45) en kaas (€3,79). Hoeveel wisselgeld krijg je?",
+        "kernvraag": "Hoe reken je snel of je genoeg geld bij je hebt zonder alles precies uit te rekenen?",
+        "ontdekkingsdoel": "Schatten met afgeronde bedragen geeft een snelle check — dan pas exact uitrekenen",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "aantalproducten": ["2 producten", "3 producten", "4+ producten"],
+          "context": ["supermarkt", "bakker", "kantine", "markt"]
+        },
+        "hints": [
+          "Rond elk bedrag af naar boven",
+          "Is de schatting al meer dan je budget? Stop dan",
+          "Reken exact: zet de komma's onder elkaar"
+        ]
+      }
+    },
+    {
+      "id": "PO-STA-01",
+      "titel": "Gegevens verzamelen en weergeven",
+      "domein": "Statistiek & Kansen",
+      "tier": "PO-3",
+      "groep": [5, 6],
+      "slo_kerndoel": "De leerling leert gegevens verzamelen, ordenen en weergeven",
+      "vereist": ["PO-VRB-02"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Verzamel gegevens via telling of enquête",
+        "Orden gegevens in een tabel",
+        "Maak een staaf- of lijndiagram",
+        "Lees conclusies uit een grafiek"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De klas wil weten wat het favoriete reisdoel is van alle leerlingen. Hoe pak je dat aan — van vraag tot grafiek?",
+        "kernvraag": "Hoe voorkom je dat iemand twee keer meegeteld wordt?",
+        "ontdekkingsdoel": "Goed onderzoek begint met een duidelijke vraag en een eerlijke manier van tellen",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "onderzoekstype": ["telling", "enquête", "meting"],
+          "context": ["klas", "school", "wijk", "sport"],
+          "grafiektype": ["staafdiagram", "lijndiagram", "tabel"]
+        },
+        "hints": [
+          "Schrijf eerst je onderzoeksvraag op",
+          "Maak een telformulier",
+          "Kies een grafiek die past bij je gegevens"
+        ]
+      }
+    },
+    {
+      "id": "PO-STA-02",
+      "titel": "Gemiddelde berekenen",
+      "domein": "Statistiek & Kansen",
+      "tier": "PO-3",
+      "groep": [7, 8],
+      "slo_kerndoel": "De leerling leert het gemiddelde berekenen en interpreteren",
+      "vereist": ["PO-STA-01", "PO-BEW-08"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 6,
+      "vaardigheden": [
+        "Bereken het gemiddelde van een gegevensset",
+        "Interpreteer het gemiddelde als 'eerlijk verdelen'",
+        "Begrijp dat het gemiddelde niet altijd in de dataset zit",
+        "Vergelijk gemiddelden van verschillende groepen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Vijf vrienden verdienen met bijbaantjes: €12, €18, €15, €9, €21. Ze willen het eerlijk verdelen. Hoeveel krijgt iedereen?",
+        "kernvraag": "Is het gemiddelde altijd eerlijk? Wat als één persoon €200 verdiende?",
+        "ontdekkingsdoel": "Het gemiddelde is de 'eerlijke verdeling' — maar één extreme waarde trekt het flink naar zich toe",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "datasetkenmerk": ["symmetrisch", "één uitbijter"],
+          "context": ["zakgeld", "sportscores", "temperatuur", "cijfers"]
+        },
+        "hints": [
+          "Tel alle waarden bij elkaar op",
+          "Deel door het aantal waarden",
+          "Zou iedereen dit bedrag tevreden maken?"
+        ]
+      }
+    },
+    {
+      "id": "PO-GEO-04",
+      "titel": "Symmetrie en spiegeling",
+      "domein": "Meetkunde",
+      "tier": "PO-3",
+      "groep": [5, 6],
+      "slo_kerndoel": "De leerling leert symmetrie herkennen en toepassen",
+      "vereist": ["PO-GEO-01"],
+      "representatieniveaus": ["concreet", "schematisch"],
+      "geschatteUren": 6,
+      "vaardigheden": [
+        "Herken symmetrische figuren",
+        "Teken de symmetrieas",
+        "Spiegelbeelden tekenen op ruitjespapier",
+        "Herken rotationele symmetrie"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een vlinder heeft twee vleugels die precies hetzelfde zijn. Welke lijn kun je trekken zodat beide zijden gelijk zijn?",
+        "kernvraag": "Hoeveel symmetrie-assen kan een figuur hebben?",
+        "ontdekkingsdoel": "Symmetrie is een eigenschap van een figuur — sommige figuren hebben er meerdere of zelfs oneindig",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "figuurtype": ["hart", "ster", "letter", "willekeurig"],
+          "representatie": ["vouwen", "tekenen op raster", "raaklijn bepalen"]
+        },
+        "hints": [
+          "Vouw het figuur: vallen de twee helften samen?",
+          "De vouwlijn is de symmetrieas",
+          "Hoeveel keer kun je het vouwen?"
+        ]
+      }
+    },
+    {
+      "id": "PO-GEO-05",
+      "titel": "Coördinaten in het platte vlak",
+      "domein": "Meetkunde",
+      "tier": "PO-4",
+      "groep": [7, 8],
+      "slo_kerndoel": "De leerling leert werken met coördinaten",
+      "vereist": ["PO-GEO-02", "PO-GET-07"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Lees en noteer coördinaten (x, y)",
+        "Plot punten in alle vier kwadranten",
+        "Bereken afstand tussen twee punten horizontaal/verticaal",
+        "Gebruik coördinaten om figuren te beschrijven"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Op een schatkaart kun je een locatie aangeven met twee getallen: 3 stappen naar rechts, 5 stappen omhoog. Hoe schrijf je dat op?",
+        "kernvraag": "Waarom geef je altijd eerst de x-coördinaat en dan de y?",
+        "ontdekkingsdoel": "Coördinaten zijn een afspraak — als iedereen dezelfde volgorde aanhoudt, begrijpt iedereen elkaar",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "kwadrant": ["kwadrant I", "alle vier kwadranten"],
+          "context": ["schatkaart", "stadsplattegrond", "raster-spel", "grafieken"]
+        },
+        "hints": [
+          "Begin altijd bij de oorsprong (0,0)",
+          "Eerst horizontaal (x), dan verticaal (y)",
+          "Negatieve x is naar links, negatieve y naar beneden"
+        ]
+      }
+    },
+    {
+      "id": "PO-MEE-10",
+      "titel": "Hoeken meten en tekenen",
+      "domein": "Meten",
+      "tier": "PO-3",
+      "groep": [6, 7],
+      "slo_kerndoel": "De leerling leert hoeken meten en classificeren",
+      "vereist": ["PO-GEO-01", "PO-MEE-04"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 6,
+      "vaardigheden": [
+        "Classificeer hoeken: scherp, recht, stomp, gestrekt",
+        "Meet hoeken met een gradenboog",
+        "Teken hoeken van gegeven grootte",
+        "Bereken ontbrekende hoeken in figuren"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een deur staat half open. Is de hoek die hij maakt scherp, recht of stomp? Hoe meet je dat?",
+        "kernvraag": "Hoeveel graden heeft een volle draai? En een halve?",
+        "ontdekkingsdoel": "Hoeken zijn maten van draaiing — een rechte hoek is een kwart draai, 90 graden",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "hoektype": ["scherp <90°", "recht 90°", "stomp 90-180°", "gestrekt 180°"],
+          "context": ["deur", "klok-wijzers", "helling", "dak"]
+        },
+        "hints": [
+          "Leg de gradenboog met de middellijn op de hoekpunt",
+          "Lees af waar de andere zijde de schaal snijdt",
+          "Scherp < 90°, stomp > 90°"
+        ]
+      }
+    },
+    {
+      "id": "PO-BEW-10",
+      "titel": "Bewerkingsvolgorde en haakjes",
+      "domein": "Bewerkingen",
+      "tier": "PO-4",
+      "groep": [7, 8],
+      "slo_kerndoel": "De leerling leert de volgorde van bewerkingen toepassen",
+      "vereist": ["PO-BEW-08"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 6,
+      "vaardigheden": [
+        "Pas de juiste bewerkingsvolgorde toe",
+        "Begrijp de rol van haakjes",
+        "Onderscheid bewerkingen op gelijk niveau",
+        "Schrijf contextproblemen als correcte sommen op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een bakker bakt 3 partijen van 12 broodjes en verkoopt er daarna 8. Schrijf dit als één berekening. Wat zijn de mogelijke antwoorden — en welke klopt?",
+        "kernvraag": "Maakt de volgorde van rekenen uit? Geef een voorbeeld waar het fout gaat.",
+        "ontdekkingsdoel": "Zonder afspraken over volgorde geeft dezelfde som verschillende antwoorden — haakjes maken het ondubbelzinnig",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "bewerkingen": ["+ en ×", "alle vier", "met haakjes"],
+          "context": ["bakker", "sportwedstrijd", "inkopen", "fabriek"]
+        },
+        "hints": [
+          "Eerst haakjes, dan machten, dan × en ÷, dan + en −",
+          "Zet haakjes om wat je als eerste wilt berekenen",
+          "Controleer: klopt je antwoord met de situatie?"
+        ]
+      }
+    },
+    {
+      "id": "PO-BRE-06",
+      "titel": "Breuken vermenigvuldigen en delen",
+      "domein": "Breuken & Verhoudingen",
+      "tier": "PO-4",
+      "groep": [7, 8],
+      "slo_kerndoel": "De leerling leert breuken vermenigvuldigen en delen",
+      "vereist": ["PO-BRE-03"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Vermenigvuldig een breuk met een geheel getal",
+        "Vermenigvuldig twee breuken",
+        "Deel een breuk door een geheel getal",
+        "Begrijp 'delen door een breuk' als omgekeerd vermenigvuldigen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een recept voor 4 personen vraagt 2/3 kopje suiker. Je maakt het voor 6 personen. Hoeveel suiker heb je nodig?",
+        "kernvraag": "Waarom is ½ ÷ ¼ gelijk aan 2 — en niet aan ¼?",
+        "ontdekkingsdoel": "Delen door een breuk is hetzelfde als vermenigvuldigen met het omgekeerde — want je vraagt 'hoe vaak past ¼ in ½?'",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "operatie": ["breuk × geheel", "breuk × breuk", "breuk ÷ geheel", "breuk ÷ breuk"],
+          "context": ["recept", "touw verdelen", "verf", "tijd"]
+        },
+        "hints": [
+          "Vermenigvuldigen: teller × teller, noemer × noemer",
+          "Delen: draai de tweede breuk om en vermenigvuldig",
+          "Vereenvoudig voor je berekent als dat kan"
+        ]
+      }
+    },
+    {
+      "id": "PO-BRE-07",
+      "titel": "Schaal en kaarten",
+      "domein": "Breuken & Verhoudingen",
+      "tier": "PO-4",
+      "groep": [7, 8],
+      "slo_kerndoel": "De leerling leert werken met schaal",
+      "vereist": ["PO-BRE-04", "PO-MEE-04"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Begrijp schaal als verhouding (1:100)",
+        "Bereken werkelijke afstand uit kaartafstand",
+        "Bereken kaartafstand uit werkelijke afstand",
+        "Werk met schaalmodellen en plattegronden"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Op een plattegrond van de school (schaal 1:200) is de gymzaal 8 cm lang. Hoe lang is de echte gymzaal?",
+        "kernvraag": "Als je de schaal verdubbelt, wordt de kaart dan groter of kleiner?",
+        "ontdekkingsdoel": "Schaal is een verhouding: elk onderdeel van de kaart staat voor een vaste hoeveelheid in de werkelijkheid",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "schaal": ["1:100", "1:200", "1:1000", "1:50.000"],
+          "context": ["schoolplattegrond", "stadskaart", "modeltrein", "landkaart"]
+        },
+        "hints": [
+          "Schaal 1:200 betekent: 1 cm op de kaart = 200 cm echt",
+          "Kaart → echt: vermenigvuldig met de schaaldeler",
+          "Echt → kaart: deel door de schaaldeler"
+        ]
+      }
+    },
+    {
+      "id": "VO-BEW-01",
+      "titel": "Rekenen met negatieve getallen",
+      "domein": "Bewerkingen",
+      "tier": "VO-1",
+      "leerjaar": [1],
+      "niveau": ["vmbo-b", "vmbo-k", "vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert optellen, aftrekken, vermenigvuldigen en delen met negatieve getallen",
+      "vereist": ["PO-GET-07"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Tel op en trek af met negatieve getallen",
+        "Vermenigvuldig en deel negatieve getallen",
+        "Pas tekenregels toe (min × min = plus)",
+        "Los contextproblemen op met negatieve getallen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Het is -4°C en de temperatuur daalt nog met 6 graden. Wat is de nieuwe temperatuur? En als het daarna 3 keer zo koud wordt — hoe druk je dat uit?",
+        "kernvraag": "Waarom is min × min = plus — is dat niet vreemd?",
+        "ontdekkingsdoel": "Negatief × negatief is positief omdat je een tegenstelling negeert — 'het omgekeerde van verlies' is winst",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "operatie": ["optellen", "aftrekken", "vermenigvuldigen", "delen"],
+          "context": ["temperatuur", "schulden", "hoogteverschil", "tijdzones"]
+        },
+        "hints": [
+          "Gebruik de getallenlijn voor optellen en aftrekken",
+          "Gelijke tekens × = plus, verschillende tekens × = min",
+          "Controleer: is de uitkomst logisch in de context?"
+        ]
+      }
+    },
+    {
+      "id": "VO-MEE-02",
+      "titel": "Eenheden omrekenen",
+      "domein": "Meten",
+      "tier": "VO-1",
+      "leerjaar": [1, 2],
+      "niveau": ["vmbo-b", "vmbo-k", "vmbo-tl"],
+      "slo_kerndoel": "De leerling leert eenheden van lengte, gewicht, inhoud en tijd omrekenen",
+      "vereist": ["PO-MEE-04", "PO-MEE-08", "PO-MEE-09"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Reken om tussen eenheden van lengte (mm, cm, dm, m, km)",
+        "Reken om tussen eenheden van gewicht (mg, g, kg, ton)",
+        "Reken om tussen eenheden van inhoud (ml, cl, dl, l)",
+        "Reken om met tijdseenheden (s, min, uur, dag)"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een hardloper loopt 5 km in 25 minuten. Hoeveel meter per seconde is dat? En hoeveel km/uur?",
+        "kernvraag": "Welke eenheid kies je voor snelheid — en maakt die keuze iets uit voor het getal?",
+        "ontdekkingsdoel": "Eenheden omrekenen is vermenigvuldigen of delen met een vaste factor — je kiest de eenheid die past bij het getal",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "eenheidtype": ["lengte", "gewicht", "inhoud", "tijd", "snelheid"],
+          "context": ["sport", "koken", "transport", "bouw"]
+        },
+        "hints": [
+          "Schrijf de omrekenfactor op (1 km = 1000 m)",
+          "Groter getal → kleinere eenheid: vermenigvuldig",
+          "Kleiner getal → grotere eenheid: deel"
+        ]
+      }
+    },
+    {
+      "id": "VO-GEO-03",
+      "titel": "Meetkunde: omtrek en oppervlakte van vlakke figuren",
+      "domein": "Meetkunde VO",
+      "tier": "VO-1",
+      "leerjaar": [1, 2],
+      "niveau": ["vmbo-b", "vmbo-k", "vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert oppervlakte berekenen van driehoeken, parallelogrammen en cirkels",
+      "vereist": ["PO-MEE-06", "PO-MEE-10"],
+      "representatieniveaus": ["concreet", "schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Bereken omtrek en oppervlakte van driehoek",
+        "Bereken omtrek en oppervlakte van parallellogram en ruit",
+        "Bereken omtrek (π×d) en oppervlakte (π×r²) van cirkel",
+        "Los samengestelde figuren op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een architect ontwerpt een park met een cirkelvormige fontein (straal 3 m) omgeven door een driehoekig grasveld. Hoeveel gras en hoeveel tegels heb je nodig?",
+        "kernvraag": "Hoe bereken je de oppervlakte van een stuk gras dat geen nette rechthoek is?",
+        "ontdekkingsdoel": "Elke figuur kan opgebouwd of afgeleid worden van rechthoeken en driehoeken — en de cirkel volgt een eigen patroon met π",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "figuur": ["driehoek", "parallellogram", "cirkel", "samengesteld"],
+          "context": ["park", "logo", "vloer", "sportveld"]
+        },
+        "hints": [
+          "Driehoek: ½ × grondlijn × hoogte",
+          "Cirkel: A = π × r²",
+          "Samengesteld: splits in bekende figuren"
+        ]
+      }
+    },
+    {
+      "id": "VO-VRB-02",
+      "titel": "Directe en indirecte evenredigheid",
+      "domein": "Verbanden & Patronen",
+      "tier": "VO-1",
+      "leerjaar": [2, 3],
+      "niveau": ["vmbo-k", "vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert directe en indirecte evenredigheid herkennen en berekenen",
+      "vereist": ["PO-BRE-04", "VO-VRB-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Herken directe evenredigheid: y = kx",
+        "Herken indirecte evenredigheid: y = k/x",
+        "Bereken de evenredigheidsconstante",
+        "Los evenredigheidsproblemen op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "5 schilders verven een huis in 8 dagen. Hoe lang doen 10 schilders erover? En 2 schilders?",
+        "kernvraag": "Als je het aantal schilders verdubbelt, wordt het dan ook twee keer zo snel?",
+        "ontdekkingsdoel": "Bij indirecte evenredigheid: meer van het ene betekent minder van het andere — het product blijft gelijk",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "type": ["direct", "indirect"],
+          "context": ["schilders", "snelheid en tijd", "kiloprijs", "vermogen en spanning"]
+        },
+        "hints": [
+          "Direct: als x verdubbelt, verdubbelt y ook",
+          "Indirect: als x verdubbelt, halveert y",
+          "Indirect: x × y = constante"
+        ]
+      }
+    },
+    {
+      "id": "VO-ALG-04",
+      "titel": "Verhoudingen en schaal in VO",
+      "domein": "Algebra",
+      "tier": "VO-1",
+      "leerjaar": [1, 2],
+      "niveau": ["vmbo-b", "vmbo-k"],
+      "slo_kerndoel": "De leerling leert verhoudingen toepassen in praktische situaties",
+      "vereist": ["PO-BRE-07", "PO-BRE-04"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Los verhoudingsproblemen op via de rijmethode",
+        "Gebruik de verhoudingstabel",
+        "Pas verhoudingen toe in praktische beroepscontexten",
+        "Bereken met procentuele verhoudingen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een timmerman gebruikt de verhouding 3:5 voor cement en zand. Hij heeft 12 emmers cement. Hoeveel zand heeft hij nodig?",
+        "kernvraag": "Wat verander je en wat blijft hetzelfde als je de hoeveelheid opschaalt?",
+        "ontdekkingsdoel": "De verhouding zelf verandert nooit — alleen de schaal",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["bouw", "koken", "medicijnen", "benzine/olie"],
+          "methode": ["rijmethode", "verhoudingstabel", "formule"]
+        },
+        "hints": [
+          "Schrijf de verhouding als tabel",
+          "Zoek de vermenigvuldigingsfactor",
+          "Pas die factor toe op de andere waarde"
+        ]
+      }
+    },
+    {
+      "id": "VO-GEO-04",
+      "titel": "Gelijkvormigheid en schaal",
+      "domein": "Meetkunde VO",
+      "tier": "VO-2",
+      "leerjaar": [2, 3],
+      "niveau": ["vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert gelijkvormige figuren herkennen en berekenen",
+      "vereist": ["VO-GEO-03", "PO-BRE-04"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Herken gelijkvormige figuren",
+        "Bereken ontbrekende zijden via de schaalfactor",
+        "Pas gelijkvormigheid toe in praktische situaties",
+        "Gebruik de eigenschappen van vergelijkbare driehoeken"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een boom werpt een schaduw van 8 m. Naast de boom staat een paal van 2 m met een schaduw van 1,6 m. Hoe hoog is de boom?",
+        "kernvraag": "Waarom zijn de driehoeken in dit probleem gelijkvormig?",
+        "ontdekkingsdoel": "Gelijkvormige figuren hebben dezelfde hoeken — hun zijden zijn in dezelfde verhouding",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "context": ["schaduw en boom", "luchtfoto en werkelijkheid", "vergrootglas", "fotokopie"],
+          "onbekende": ["zijde", "schaalfactor", "hoek"]
+        },
+        "hints": [
+          "Schrijf de verhouding van bekende zijden op",
+          "Die schaalfactor geldt voor alle zijden",
+          "Los de vergelijking op"
+        ]
+      }
+    },
+    {
+      "id": "VO-FUN-06",
+      "titel": "Verbanden: niet-lineaire grafieken interpreteren",
+      "domein": "Functies",
+      "tier": "VO-2",
+      "leerjaar": [2, 3],
+      "niveau": ["vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert niet-lineaire verbanden herkennen en beschrijven",
+      "vereist": ["VO-VRB-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Herken lineaire vs. niet-lineaire verbanden in een grafiek",
+        "Lees kwalitatief gedrag af uit een grafiek",
+        "Beschrijf situaties die leiden tot kwadratische of exponentiële grafiek",
+        "Verbind verhaaltje aan de juiste grafiekvorm"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een steen valt van een brug. Hoe verandert de snelheid? Hoe verandert de afstand? Teken beide grafieken en leg het verschil uit.",
+        "kernvraag": "Als de snelheid lineair stijgt, wat doet de afstand dan?",
+        "ontdekkingsdoel": "Snelheid die lineair groeit geeft een kwadratische afstand — de grafiek wordt steiler en steiler",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "verbandtype": ["lineair", "kwadratisch", "exponentieel", "afnemend"],
+          "context": ["valbeweging", "bevolkingsgroei", "afkoeling", "verkeer"]
+        },
+        "hints": [
+          "Groeit het steeds hetzelfde? Dan lineair",
+          "Groeit het steeds sneller? Dan kwadratisch of exponentieel",
+          "Is er een maximum of minimum?"
+        ]
+      }
+    },
+    {
+      "id": "VO-STA-04",
+      "titel": "Statistiek: spreidingsmaten",
+      "domein": "Statistiek & Kansen",
+      "tier": "VO-2",
+      "leerjaar": [2, 3],
+      "niveau": ["vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert spreidingsmaten berekenen en interpreteren",
+      "vereist": ["VO-STA-01"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 8,
+      "vaardigheden": [
+        "Bereken bereik en interkwartielafstand",
+        "Teken en lees een boxplot",
+        "Bereken standaardafwijking (met rekenmachine)",
+        "Interpreteer spreiding in context"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Twee klassen halen hetzelfde gemiddelde voor een toets: 6,5. Maar in klas A zitten alle cijfers tussen 6 en 7, in klas B van 2 tot 10. Wat zegt het gemiddelde hier niet?",
+        "kernvraag": "Wanneer is een kleine spreiding goed — en wanneer juist niet?",
+        "ontdekkingsdoel": "Het gemiddelde vertelt niets over spreiding — twee groepen met hetzelfde gemiddelde kunnen totaal anders zijn",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "spreidingsmaat": ["bereik", "IQR", "boxplot", "standaardafwijking"],
+          "context": ["toetscijfers", "fabrieksproductie", "sportprestaties", "salaris"]
+        },
+        "hints": [
+          "Bereik = maximum − minimum",
+          "Sorteer data voor kwartielen: Q1 is de mediaan van de onderste helft",
+          "IQR = Q3 − Q1"
+        ]
+      }
+    },
+    {
+      "id": "VO-ALG-05",
+      "titel": "Machten en wortels",
+      "domein": "Algebra",
+      "tier": "VO-2",
+      "leerjaar": [2, 3],
+      "niveau": ["vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert rekenen met machten en wortels",
+      "vereist": ["VO-ALG-01", "PO-BEW-07"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Bereken en vereenvoudig machtsverheffingen",
+        "Pas machtsrekenregels toe (aᵐ·aⁿ = aᵐ⁺ⁿ)",
+        "Bereken vierkantswortels exact en bij benadering",
+        "Werk met negatieve en gebroken exponenten"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een bacterie deelt zich elke 20 minuten. Na 2 uur (= 6 delingen): hoeveel bacteriën zijn er? Schrijf het als macht.",
+        "kernvraag": "Is 2⁶ hetzelfde als 6²? Probeer het.",
+        "ontdekkingsdoel": "De basis en de exponent spelen totaal verschillende rollen — ze zijn niet uitwisselbaar",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "operatie": ["berekenen", "machtsregels", "wortels", "negatieve exponenten"],
+          "context": ["bacteriën", "computegeheugen (bytes)", "rentegroei", "schaal"]
+        },
+        "hints": [
+          "aᵐ × aⁿ = aᵐ⁺ⁿ (zelfde basis: exponenten optellen)",
+          "(aᵐ)ⁿ = aᵐˣⁿ",
+          "√a = a^(1/2)"
+        ]
+      }
+    },
+    {
+      "id": "VO-ALG-06",
+      "titel": "Ontbinden in factoren",
+      "domein": "Algebra",
+      "tier": "VO-2",
+      "leerjaar": [3, 4],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert algebraïsche expressies ontbinden in factoren",
+      "vereist": ["VO-ALG-02", "VO-ALG-05"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Ontbind via gemeenschappelijke factor",
+        "Herken en ontbind merkwaardige producten (a²-b², (a+b)²)",
+        "Ontbind kwadratische drietermen",
+        "Gebruik factorisatie om vergelijkingen op te lossen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een rechthoekig terras heeft oppervlakte x²+5x+6. Wat zijn de mogelijke afmetingen in x?",
+        "kernvraag": "Waarom is ontbinden nuttig als je al kunt uitwerken?",
+        "ontdekkingsdoel": "Ontbinden is het omgekeerde van uitwerken — het laat zien welke factoren een expressie opbouwen, en dat maakt vergelijkingen oplosbaar",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "type": ["gemeenschappelijke factor", "merkwaardig product", "kwadratische drieterm"],
+          "context": ["oppervlakte", "winstformule", "projectiel"]
+        },
+        "hints": [
+          "Zoek altijd eerst een gemeenschappelijke factor",
+          "Herken (a+b)(a-b) = a²-b²?",
+          "Zoek twee getallen met som=b en product=c in x²+bx+c"
+        ]
+      }
+    },
+    {
+      "id": "VO-MEE-03",
+      "titel": "Inhoud en oppervlakte van ruimtefiguren",
+      "domein": "Meten",
+      "tier": "VO-2",
+      "leerjaar": [2, 3],
+      "niveau": ["vmbo-tl", "havo", "vwo"],
+      "slo_kerndoel": "De leerling leert inhoud en oppervlakte van piramides, kegels en bollen berekenen",
+      "vereist": ["VO-MEE-01", "VO-GEO-03"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Bereken inhoud van piramide en kegel (⅓ × grondvlak × hoogte)",
+        "Bereken oppervlakte van bol (4πr²) en inhoud (4/3 πr³)",
+        "Kies juiste formule voor elk figuur",
+        "Los samengestelde ruimtefiguren op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een ijscoverkoper heeft kegels van hoogte 12 cm en straal 3 cm. Een bol ijs heeft straal 3 cm. Past de bol precies in de kegel?",
+        "kernvraag": "Wat heeft meer inhoud: een kegel of een bol met dezelfde straal?",
+        "ontdekkingsdoel": "De factor ⅓ in de kegelformule vertelt dat een kegel precies een derde van de bijbehorende cilinder is — je kunt het bewijzen door te gieten",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "figuur": ["kegel", "piramide", "bol", "samengesteld"],
+          "context": ["ijsco", "tent", "silo", "planeet"]
+        },
+        "hints": [
+          "Kegel: V = ⅓ × π × r² × h",
+          "Bol: V = 4/3 × π × r³",
+          "Samengesteld: tel de delen op of trek af"
+        ]
+      }
+    },
+    {
+      "id": "VO-FUN-07",
+      "titel": "Logaritmen",
+      "domein": "Functies",
+      "tier": "VO-3",
+      "leerjaar": [4, 5],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert logaritmen begrijpen en toepassen",
+      "vereist": ["VO-FUN-03"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Begrijp logaritme als inverse van machtsverheffing",
+        "Bereken logaritmen met en zonder rekenmachine",
+        "Pas logaritmerekenregels toe",
+        "Los exponentiële vergelijkingen op met logaritmen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een infectieziekte verspreidt zich: elke dag verdubbelt het aantal besmette mensen. Dag 1: 10 mensen. Op welke dag zijn er meer dan 1 miljoen besmet?",
+        "kernvraag": "Je weet de formule 10 × 2^t = 1.000.000. Hoe los je t op als t in de exponent staat?",
+        "ontdekkingsdoel": "Logaritmen halen de variabele uit de exponent — ze zijn de inverse van machtsverheffing",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "basis": ["2", "10", "e (ln)"],
+          "context": ["virusverspreiding", "aardbeving (richter)", "geluidssterkte (decibel)", "rente"]
+        },
+        "hints": [
+          "log₂(x) vraagt: '2 tot de macht hoeveelste is x?'",
+          "Neem de log van beide kanten van de vergelijking",
+          "log(aⁿ) = n × log(a)"
+        ]
+      }
+    },
+    {
+      "id": "VO-GEO-05",
+      "titel": "Goniometrische functies en grafieken",
+      "domein": "Meetkunde VO",
+      "tier": "VO-3",
+      "leerjaar": [4, 5],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert goniometrische functies analyseren",
+      "vereist": ["VO-GEO-02"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Schets grafieken van sin(x), cos(x) en tan(x)",
+        "Bepaal periode, amplitude en faseverschuiving",
+        "Pas de algemene vorm a·sin(bx+c)+d toe",
+        "Los goniometrische vergelijkingen op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "De waterstand in een haven volgt een sinusgolf: bij vloed 4,5 m, bij eb 0,5 m, cyclus 12 uur. Schrijf een formule en teken de grafiek.",
+        "kernvraag": "Wat verandert er in de grafiek als je de periode halveert?",
+        "ontdekkingsdoel": "Periodieke verschijnselen in de natuur zijn bijna altijd sinus- of cosinusgolven — amplitude en periode beschrijven alles",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "parameter": ["amplitude", "periode", "faseverschuiving", "verticale verschuiving"],
+          "context": ["getij", "hartslag", "geluidsgolf", "seizoenstemperatuur"]
+        },
+        "hints": [
+          "Amplitude = (max - min) / 2",
+          "Periode = breedte van één volledige golf",
+          "Algemene vorm: a·sin(2π/T · x) + d"
+        ]
+      }
+    },
+    {
+      "id": "VO-ALG-07",
+      "titel": "Algebraïsche breuken en vergelijkingen",
+      "domein": "Algebra",
+      "tier": "VO-3",
+      "leerjaar": [4, 5],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert rekenen met algebraïsche breuken",
+      "vereist": ["VO-ALG-06"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Vereenvoudig algebraïsche breuken",
+        "Tel algebraïsche breuken op en trek ze af",
+        "Los breukenvergelijkingen op",
+        "Herken en behandel beperkingen van het domein"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een boot vaart stroomopwaarts 30 km en stroomafwaarts 30 km. De stroomsnelheid is 3 km/uur, de bootsnelheid v km/uur. Wat is de totale reistijd?",
+        "kernvraag": "Waarom is de totale tijd niet gewoon 60/v?",
+        "ontdekkingsdoel": "Tijd = afstand/snelheid — met twee verschillende snelheden krijg je twee algebraïsche breuken die je moet optellen",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "operatie": ["vereenvoudigen", "optellen", "vergelijking oplossen"],
+          "context": ["boot en stroom", "pijpen vullen", "werk en tijd"]
+        },
+        "hints": [
+          "Schrijf de tijden als breuken: 30/(v+3) en 30/(v-3)",
+          "Gemeenschappelijke noemer = (v+3)(v-3)",
+          "Let op: v ≠ 3 (deling door nul)"
+        ]
+      }
+    },
+    {
+      "id": "VO-STA-05",
+      "titel": "Kansen: combinatoriek en tellen",
+      "domein": "Statistiek & Kansen",
+      "tier": "VO-3",
+      "leerjaar": [4, 5],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert permutaties en combinaties berekenen",
+      "vereist": ["VO-STA-02"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Bereken het aantal permutaties (volgorde telt)",
+        "Bereken het aantal combinaties (volgorde telt niet)",
+        "Pas de formules n! en C(n,k) toe",
+        "Los telprincipevraagstukken op"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een pincode heeft 4 cijfers uit {0-9}, geen herhaling. Hoeveel mogelijke codes zijn er? En als de volgorde niet uitmaakt (een 'wachtwoord' van 4 letters)?",
+        "kernvraag": "Wanneer maakt volgorde wél uit — en wanneer niet?",
+        "ontdekkingsdoel": "Als volgorde telt, gebruik je permutaties; als het alleen om de selectie gaat, gebruik je combinaties",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "type": ["permutaties", "combinaties", "gemengd"],
+          "context": ["pincode", "team samenstellen", "keuzemenu", "loten"]
+        },
+        "hints": [
+          "Volgorde telt: P(n,k) = n!/(n-k)!",
+          "Volgorde telt niet: C(n,k) = n! / (k! × (n-k)!)",
+          "Vraag jezelf: levert een andere volgorde een andere uitkomst op?"
+        ]
+      }
+    },
+    {
+      "id": "VO-FUN-08",
+      "titel": "Rijen en reeksen",
+      "domein": "Functies",
+      "tier": "VO-3",
+      "leerjaar": [5, 6],
+      "niveau": ["vwo"],
+      "slo_kerndoel": "De leerling leert rekenkundige en meetkundige rijen analyseren",
+      "vereist": ["VO-FUN-03", "VO-ALG-05"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Herken en beschrijf rekenkundige rijen",
+        "Herken en beschrijf meetkundige rijen",
+        "Bereken de som van rekenkundige en meetkundige reeksen",
+        "Pas rijen toe in financiële contexten"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Je spaart elk jaar €500 extra. Na 10 jaar heb je totaal gespaard: hoeveel? En als je elk jaar 10% meer spaart dan het jaar ervoor?",
+        "kernvraag": "Wat is het verschil tussen 'steeds evenveel erbij' en 'steeds een vaste factor groter'?",
+        "ontdekkingsdoel": "Rekenkundige rijen groeien lineair, meetkundige exponentieel — op de lange termijn wint de meetkundige altijd",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "rijtype": ["rekenkundig", "meetkundig"],
+          "context": ["sparen", "lening aflossen", "bevolkingsgroei", "annuïteit"]
+        },
+        "hints": [
+          "Rekenkundig: aₙ = a₁ + (n-1)d; som = n/2 × (a₁ + aₙ)",
+          "Meetkundig: aₙ = a₁ × rⁿ⁻¹; som = a₁ × (rⁿ-1)/(r-1)",
+          "Is de verhouding constant? Dan meetkundig"
+        ]
+      }
+    },
+    {
+      "id": "VO-FUN-09",
+      "titel": "Integreren: toepassingen",
+      "domein": "Functies",
+      "tier": "VO-3",
+      "leerjaar": [5, 6],
+      "niveau": ["vwo"],
+      "slo_kerndoel": "De leerling leert integraalrekening toepassen in contexten",
+      "vereist": ["VO-FUN-05"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Bereken oppervlakte tussen twee grafieken",
+        "Pas integralen toe in bewegingsvraagstukken",
+        "Bereken gemiddelde waarde van een functie",
+        "Los toepassingsproblemen op met de kettingregel"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een rivier heeft een dwarsdoorsnede die beschreven wordt door de functie d(x) = -x²+4. Hoeveel water stroomt er per seconde door als de stroomsnelheid 2 m/s is?",
+        "kernvraag": "Wat betekent de integraal van een snelheidsfunctie in het echt?",
+        "ontdekkingsdoel": "Integreren geeft de 'totale hoeveelheid' als je een snelheid of dichtheid hebt — oppervlakte, inhoud, massa",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "toepassing": ["oppervlakte", "beweging", "gemiddelde waarde", "inhoud rotatiefiguur"],
+          "context": ["rivier", "auto", "warmteopslag", "tank vullen"]
+        },
+        "hints": [
+          "Stel de integraal op met de juiste grenzen",
+          "Oppervlakte tussen twee functies: ∫(f-g)dx",
+          "Gemiddelde waarde: 1/(b-a) × ∫f(x)dx"
+        ]
+      }
+    },
+    {
+      "id": "VO-GEO-06",
+      "titel": "Vectoren in het vlak",
+      "domein": "Meetkunde VO",
+      "tier": "VO-3",
+      "leerjaar": [4, 5],
+      "niveau": ["vwo"],
+      "slo_kerndoel": "De leerling leert werken met vectoren",
+      "vereist": ["PO-GEO-05", "VO-GEO-02"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 12,
+      "vaardigheden": [
+        "Beschrijf vectoren als pijlen en als kolomvectoren",
+        "Tel vectoren op, trek af en vermenigvuldig met scalair",
+        "Bereken lengte en richting van een vector",
+        "Gebruik vectoren in meetkunde- en fysicaproblemen"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een schip vaart met snelheid (4, 3) km/uur (oost en noord). Er staat een zijwind van (-1, 2) km/uur. Wat is de werkelijke koers?",
+        "kernvraag": "Hoe voeg je twee snelheden in verschillende richtingen samen?",
+        "ontdekkingsdoel": "Vectoren zijn grootheden met zowel grootte als richting — je telt ze op component voor component",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "operatie": ["optellen", "aftrekken", "scalair vermenigvuldigen", "lengte berekenen"],
+          "context": ["scheepvaart", "vliegtuig en wind", "krachten", "verplaatsing"]
+        },
+        "hints": [
+          "Componentsgewijs optellen: (a,b)+(c,d) = (a+c, b+d)",
+          "Lengte vector: √(x²+y²)",
+          "Richting: arctan(y/x)"
+        ]
+      }
+    },
+    {
+      "id": "VO-STA-06",
+      "titel": "Toetsen van hypothesen",
+      "domein": "Statistiek & Kansen",
+      "tier": "VO-3",
+      "leerjaar": [5, 6],
+      "niveau": ["havo", "vwo"],
+      "slo_kerndoel": "De leerling leert statistische hypothesen opstellen en toetsen",
+      "vereist": ["VO-STA-03"],
+      "representatieniveaus": ["schematisch", "formeel"],
+      "geschatteUren": 10,
+      "vaardigheden": [
+        "Formuleer nul- en alternatieve hypothese",
+        "Kies een significantieniveau",
+        "Bereken de toetsingsgrootheid",
+        "Interpreteer p-waarde en trek conclusie"
+      ],
+      "pedagogisch": {
+        "ankersituatie": "Een medicijnfabrikant claimt dat hun pil in 70% van de gevallen werkt. In een steekproef van 20 patiënten werkt het bij 11. Is de claim geloofwaardig?",
+        "kernvraag": "Hoe beslis je statistisch of een resultaat 'toevallig' is of 'echt'?",
+        "ontdekkingsdoel": "Statistisch toetsen kwantificeert hoe waarschijnlijk een uitkomst is als de nulhypothese waar is — de p-waarde is die kans",
+        "verboden_contexten": [],
+        "tweakparameters": {
+          "verdeling": ["binomiaal", "normaal"],
+          "context": ["medicijn", "kwaliteitscontrole", "verkiezingsonderzoek", "sportdoping"]
+        },
+        "hints": [
+          "H₀: de claim klopt; H₁: de claim klopt niet",
+          "Bereken P(X ≤ 11 | p=0.7, n=20)",
+          "Als p-waarde < α (bijv. 0,05): verwerp H₀"
+        ]
+      }
+    }
+  ]
+}
